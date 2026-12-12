@@ -11,6 +11,8 @@
 **KSEM（CCF-C）会议论文已中稿** · 华为 ICT 大赛国家一等奖
 
 > 🆕 **[awesome-agent-interview](https://github.com/Serennity007/awesome-agent-interview)** —— 242 道 Agent / LLM 面试题、162 个精选仓库、64 篇论文。[在线搜索](https://serennity007.github.io/awesome-agent-interview/) · [简历仓库](https://github.com/Serennity007/resume)。
+>
+> 🧰 更多合集：[Agent 安全](https://github.com/Serennity007/awesome-agent-security) · [CS 基础](https://github.com/Serennity007/awesome-cs-fundamentals) · [网络安全](https://github.com/Serennity007/awesome-cybersecurity)。
 
 [作品集](https://serennity007.github.io/Serennity007-portfolio/) · [中文简历](https://serennity007.github.io/Serennity007-portfolio/resume.html) · [English Resume](https://serennity007.github.io/Serennity007-portfolio/resume-en.html) · [Email](mailto:1392452425a@gmail.com)
 
