@@ -10,6 +10,8 @@ M.S. student in Intelligent Science and Technology at **Beijing Institute of Tec
 
 **Paper accepted at KSEM (CCF-C)** · Huawei ICT Competition: National First Prize
 
+> 🆕 **[awesome-agent-interview](https://github.com/Serennity007/awesome-agent-interview)** — 242 Agent / LLM interview questions, 162 curated repos and 64 papers. [Searchable site](https://serennity007.github.io/awesome-agent-interview/) · [Resume repo](https://github.com/Serennity007/resume).
+
 [Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [中文简历](https://serennity007.github.io/Serennity007-portfolio/resume.html) · [English Resume](https://serennity007.github.io/Serennity007-portfolio/resume-en.html) · [Email](mailto:1392452425a@gmail.com)
 
 Download: [中文 PDF](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-ZH.pdf) · [English PDF](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-EN.pdf)
