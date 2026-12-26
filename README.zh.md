@@ -10,7 +10,7 @@ AI 研究者与开源开发者，关注智能体协作研究、智能体安全�
 
 **KSEM（CCF-C）会议论文已中稿** · 华为 ICT 大赛国家一等奖
 
-> 🆕 **新合集：** [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) —— 29 条，覆盖记忆层、时序图谱、基准与论文 · [awesome-agent-evals](https://github.com/Serennity007/awesome-agent-evals) —— 38 条，覆盖 Agent 基准、评测框架与可观测性工具。
+> 🆕 **新的 AI 合集 —— 6 个清单、183 条：** [Agent 记忆](https://github.com/Serennity007/awesome-agent-memory) · [Agent 评测](https://github.com/Serennity007/awesome-agent-evals) · [本地 AI](https://github.com/Serennity007/awesome-local-ai) · [LLM 推理](https://github.com/Serennity007/awesome-llm-reasoning) · [AI 科学家](https://github.com/Serennity007/awesome-ai-scientists) · [合成数据](https://github.com/Serennity007/awesome-synthetic-data)。
 >
 > 🧰 更多合集：[Agent 面试](https://github.com/Serennity007/awesome-agent-interview) · [Agent 安全](https://github.com/Serennity007/awesome-agent-security) · [CS 基础](https://github.com/Serennity007/awesome-cs-fundamentals) · [网络安全](https://github.com/Serennity007/awesome-cybersecurity)。
 
