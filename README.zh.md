@@ -12,7 +12,7 @@ PDF：[中文](https://serennity007.github.io/Serennity007-portfolio/assets/resu
 
 ## 现在
 
-<a href="https://serennity007.github.io/murmurbay/"><img src="assets/murmurbay.jpg" alt="MurmurBay 推演面板——判词罗生门，4 信 / 8 疑，信任网络与湾内电报" width="100%" /></a>
+<a href="https://serennity007.github.io/murmurbay/"><img src="assets/murmurbay-now.jpg" alt="MurmurBay 推演面板——判词罗生门，4 信 / 8 疑，信任网络与湾内电报" width="100%" /></a>
 
 ### MurmurBay · 呢喃湾
 

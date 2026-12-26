@@ -15,7 +15,7 @@
 - 首屏：`.github/terminal.svg`（1200×360，终端窗口风格，左侧姓名/角色/研究方向/在维护项目，右侧 `SELECTED SIGNALS` 四项：KSEM、华为 ICT、国家奖学金、NUS 交流；全部文字静态可见，仅光标与状态点做轻量动画）。首屏不放院校名称（延续用户此前移除北京理工大学等院校信息的要求）；本科教育经历只保留在 README 的 Education 行，沿用既有“贵州大学人工智能本科、排名 1/69、GPA 4.14/5”口径，不恢复北京理工大学硕士信息。
 - 项目卡片：`assets/card-*.svg`（600×240，八张），由 `node scripts/build_project_cards.mjs` 生成；改文案或加项目时改该脚本并重新运行。卡片统一深色，在 GitHub 明暗主题下都可读，每张图整体链接到对应仓库。
 - 数据卡：`assets/stats-dark.svg` / `assets/stats-light.svg`，由 `node scripts/refresh_profile_stats.mjs` 从公开 GitHub API 生成；GitHub Actions `profile-refresh.yml` 每日自动刷新并在数字变化时提交。统计口径：仅本人原创、非 fork 的公开仓库；`FOLLOWERS` 取用户数据，`STARS` / `FORKS` 为原创仓库求和，`PUBLIC REPOS` 为原创非 fork 仓库数，`TOP LANGUAGES` 按拥有该语言的原创仓库数量排序取前五。
-- Now 区块配图：`assets/murmurbay.jpg`（1240×620 宽幅），取自 https://serennity007.github.io/murmurbay/ 的 seed 42 推演面板。Now 区块采用单列（全宽配图在上、标题与正文在下），不要改回左右两栏 `<table>`：GitHub 手机端会把右栏挤成约 100px 宽的长条。八张项目卡片保留双列网格作桌面端主视觉，并在卡片下方提供 `Prefer text? / 更喜欢纯文字？` 纯文字链接行，保证手机端与读屏可直达每个仓库。
+- Now 区块配图：`assets/murmurbay-now.jpg`（1240×620 宽幅），取自 https://serennity007.github.io/murmurbay/ 的 seed 42 推演面板。Now 区块采用单列（全宽配图在上、标题与正文在下），不要改回左右两栏 `<table>`：GitHub 手机端会把右栏挤成约 100px 宽的长条。八张项目卡片保留双列网格作桌面端主视觉，并在卡片下方提供 `Prefer text? / 更喜欢纯文字？` 纯文字链接行，保证手机端与读屏可直达每个仓库。
 - 已删除旧的 `.banner.svg` 与 `.github/footer.svg`（含过期数字或未被引用）；不要再加回固定业绩数字的旧图。
 - 贡献贪吃蛇继续由 `snake.yml` 生成到 `output` 分支，在 README 末尾的折叠块中展示。
 

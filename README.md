@@ -12,7 +12,7 @@ PDF: [English](https://serennity007.github.io/Serennity007-portfolio/assets/resu
 
 ## Now
 
-<a href="https://serennity007.github.io/murmurbay/"><img src="assets/murmurbay.jpg" alt="MurmurBay dashboard — verdict 罗生门, 4 believe / 8 doubt, trust map and dispatch feed" width="100%" /></a>
+<a href="https://serennity007.github.io/murmurbay/"><img src="assets/murmurbay-now.jpg" alt="MurmurBay dashboard — verdict 罗生门, 4 believe / 8 doubt, trust map and dispatch feed" width="100%" /></a>
 
 ### MurmurBay · 呢喃湾
 
