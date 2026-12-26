@@ -6,13 +6,13 @@
 
 **[Project navigator](https://github.com/Serennity007/repo-catalog)** · [Browse by task](https://github.com/Serennity007/repo-catalog#start-with-a-task) · [完整中文导航](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md)
 
-M.S. student in Intelligent Science and Technology at **Beijing Institute of Technology** (2026 cohort). My research focuses on agent collaboration, agent safety, and multimodal large language model safety. I also build developer tools and applications.
+AI researcher and open-source builder working on agent collaboration, agent safety, and multimodal large language model safety. I build developer tools and applications.
 
 **Paper accepted at KSEM (CCF-C)** · Huawei ICT Competition: National First Prize
 
-> 🆕 **[awesome-agent-interview](https://github.com/Serennity007/awesome-agent-interview)** — 242 Agent / LLM interview questions, 162 curated repos and 64 papers. [Searchable site](https://serennity007.github.io/awesome-agent-interview/) · [Resume repo](https://github.com/Serennity007/resume).
+> 🆕 **New collections:** [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) — 29 entries on memory layers, temporal graphs, benchmarks and papers · [awesome-agent-evals](https://github.com/Serennity007/awesome-agent-evals) — 38 benchmarks, evaluation frameworks and observability tools.
 >
-> 🧰 More collections: [Agent Security](https://github.com/Serennity007/awesome-agent-security) · [CS Fundamentals](https://github.com/Serennity007/awesome-cs-fundamentals) · [Cybersecurity](https://github.com/Serennity007/awesome-cybersecurity).
+> 🧰 More collections: [Agent Interview](https://github.com/Serennity007/awesome-agent-interview) · [Agent Security](https://github.com/Serennity007/awesome-agent-security) · [CS Fundamentals](https://github.com/Serennity007/awesome-cs-fundamentals) · [Cybersecurity](https://github.com/Serennity007/awesome-cybersecurity).
 
 [Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [中文简历](https://serennity007.github.io/Serennity007-portfolio/resume.html) · [English Resume](https://serennity007.github.io/Serennity007-portfolio/resume-en.html) · [Email](mailto:1392452425a@gmail.com)
 
@@ -22,7 +22,7 @@ Download: [中文 PDF](https://serennity007.github.io/Serennity007-portfolio/ass
 
 - **KSEM · CCF-C**: Paper accepted. [CCF classification](https://www.ccf.org.cn/c/2017-04-25/592085.shtml).
 - **Research**: agent collaboration, agent safety, and multimodal large language model safety.
-- **Education**: B.S. in AI, Guizhou University; rank **1/69**, GPA **4.14/5**. M.S. at BIT.
+- **Education**: B.S. in AI, Guizhou University; rank **1/69**, GPA **4.14/5**.
 - **Honors & international experience**: National Scholarship; Huawei ICT National First Prize; NUS exchange; IELTS 6.5.
 
 ## Featured: AI Stock Screening & Quant Research Toolchain
@@ -46,7 +46,7 @@ Selected maintenance priorities. Open each first-run guide for inputs, outputs, 
 | [xss-audit-desktop](https://github.com/Serennity007/xss-audit-desktop) | Keep source locations, bounded flow evidence and human decisions together. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#audit) |
 | [agent-trace](https://github.com/Serennity007/agent-trace) | Inspect tokens, tool calls and estimated costs from local coding-agent logs. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#agent-trace) |
 | [paper-zh-translation](https://github.com/Serennity007/paper-zh-translation) | Write supplied Chinese translations into the paper's PDF coordinates and inspect the result. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#paper) |
-| [beiligong-ppt-skill](https://github.com/Serennity007/beiligong-ppt-skill) | Turn font, background, title and logo changes into a repeatable slide workflow. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#ppt) |
+| [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | Compare memory layers, temporal graphs, benchmarks and papers for LLM agents. | [Read the list](https://github.com/Serennity007/awesome-agent-memory) |
 | [taotao-futures-research](https://github.com/Serennity007/taotao-futures-research) | Compare sectors with explicit common windows, information cutoffs and sample coverage. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#futures) |
 
 [Portfolio / 作品集](https://serennity007.github.io/Serennity007-portfolio/#featured-projects) · [All projects / 全量索引](https://github.com/Serennity007/repo-catalog)

@@ -6,13 +6,13 @@
 
 **[开源项目导航](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md)** · [按用途找工具](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md#按用途直达) · [全部公开仓库分类](https://github.com/Serennity007/repo-catalog/blob/main/docs/catalog.md)
 
-**北京理工大学**智能科学与技术硕士在读（2026 级），研究方向为智能体协作研究、智能体安全、多模态大模型安全研究，同时开发 AI 工具和应用系统。
+AI 研究者与开源开发者，关注智能体协作研究、智能体安全与多模态大模型安全研究，同时开发 AI 工具和应用系统。
 
 **KSEM（CCF-C）会议论文已中稿** · 华为 ICT 大赛国家一等奖
 
-> 🆕 **[awesome-agent-interview](https://github.com/Serennity007/awesome-agent-interview)** —— 242 道 Agent / LLM 面试题、162 个精选仓库、64 篇论文。[在线搜索](https://serennity007.github.io/awesome-agent-interview/) · [简历仓库](https://github.com/Serennity007/resume)。
+> 🆕 **新合集：** [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) —— 29 条，覆盖记忆层、时序图谱、基准与论文 · [awesome-agent-evals](https://github.com/Serennity007/awesome-agent-evals) —— 38 条，覆盖 Agent 基准、评测框架与可观测性工具。
 >
-> 🧰 更多合集：[Agent 安全](https://github.com/Serennity007/awesome-agent-security) · [CS 基础](https://github.com/Serennity007/awesome-cs-fundamentals) · [网络安全](https://github.com/Serennity007/awesome-cybersecurity)。
+> 🧰 更多合集：[Agent 面试](https://github.com/Serennity007/awesome-agent-interview) · [Agent 安全](https://github.com/Serennity007/awesome-agent-security) · [CS 基础](https://github.com/Serennity007/awesome-cs-fundamentals) · [网络安全](https://github.com/Serennity007/awesome-cybersecurity)。
 
 [作品集](https://serennity007.github.io/Serennity007-portfolio/) · [中文简历](https://serennity007.github.io/Serennity007-portfolio/resume.html) · [English Resume](https://serennity007.github.io/Serennity007-portfolio/resume-en.html) · [Email](mailto:1392452425a@gmail.com)
 
@@ -22,7 +22,7 @@
 
 - **KSEM · CCF-C**: 会议论文已中稿。[CCF 会议分类](https://www.ccf.org.cn/c/2017-04-25/592085.shtml)。
 - **研究方向**: 智能体协作研究、智能体安全、多模态大模型安全研究。
-- **教育背景**: 贵州大学人工智能本科，专业排名 **1/69**，GPA **4.14/5**；北京理工大学硕士在读。
+- **教育背景**: 贵州大学人工智能本科，专业排名 **1/69**，GPA **4.14/5**。
 - **荣誉与交流**: 国家奖学金；华为 ICT 国家一等奖；新加坡国立大学交流；雅思 6.5。
 
 ## 重点项目：AI 选股与量化投研工具链
@@ -46,7 +46,7 @@
 | [xss-audit-desktop](https://github.com/Serennity007/xss-audit-desktop) | 让安全审查保留源码位置、有限流向证据和人工复核结论。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#audit) |
 | [agent-trace](https://github.com/Serennity007/agent-trace) | 从编码 Agent 的本地日志查看 token、工具调用和成本估算。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#agent-trace) |
 | [paper-zh-translation](https://github.com/Serennity007/paper-zh-translation) | 在保留论文版面坐标的前提下，把已有中文译文写回 PDF 并检查。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#paper) |
-| [beiligong-ppt-skill](https://github.com/Serennity007/beiligong-ppt-skill) | 把字号、底色、标题与院标调整变成可复跑的课件改版流程。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#ppt) |
+| [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | 对比 Agent 记忆层、时序图谱、评测基准与基础论文。 | [查看合集](https://github.com/Serennity007/awesome-agent-memory) |
 | [taotao-futures-research](https://github.com/Serennity007/taotao-futures-research) | 在共同区间、信息时点与样本覆盖明确的条件下比较产业板块。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#futures) |
 
 [Portfolio / 作品集](https://serennity007.github.io/Serennity007-portfolio/#featured-projects) · [All projects / 全量索引](https://github.com/Serennity007/repo-catalog)
