@@ -15,7 +15,7 @@
 - 首屏：`.github/terminal.svg`（1200×360，终端窗口风格，左侧姓名/角色/研究方向/在维护项目，右侧 `SELECTED SIGNALS` 四项：KSEM、华为 ICT、国家奖学金、NUS 交流；全部文字静态可见，仅光标与状态点做轻量动画）。首屏不放院校名称（延续用户此前移除北京理工大学等院校信息的要求）；本科教育经历只保留在 README 的 Education 行，沿用既有“贵州大学人工智能本科、排名 1/69、GPA 4.14/5”口径，不恢复北京理工大学硕士信息。
 - 项目卡片：`assets/card-*.svg`（600×240，八张），由 `node scripts/build_project_cards.mjs` 生成；改文案或加项目时改该脚本并重新运行。卡片统一深色，在 GitHub 明暗主题下都可读，每张图整体链接到对应仓库。
 - 数据卡：`assets/stats-dark.svg` / `assets/stats-light.svg`，由 `node scripts/refresh_profile_stats.mjs` 从公开 GitHub API 生成；GitHub Actions `profile-refresh.yml` 每日自动刷新并在数字变化时提交。统计口径：仅本人原创、非 fork 的公开仓库；`FOLLOWERS` 取用户数据，`STARS` / `FORKS` 为原创仓库求和，`PUBLIC REPOS` 为原创非 fork 仓库数，`TOP LANGUAGES` 按拥有该语言的原创仓库数量排序取前五。
-- Now 区块配图：`assets/murmurbay.jpg`（1240×820），取自 https://serennity007.github.io/murmurbay/ 的 seed 42 推演面板。
+- Now 区块配图：`assets/murmurbay.jpg`（1240×620 宽幅），取自 https://serennity007.github.io/murmurbay/ 的 seed 42 推演面板。Now 区块采用单列（全宽配图在上、标题与正文在下），不要改回左右两栏 `<table>`：GitHub 手机端会把右栏挤成约 100px 宽的长条。八张项目卡片保留双列网格作桌面端主视觉，并在卡片下方提供 `Prefer text? / 更喜欢纯文字？` 纯文字链接行，保证手机端与读屏可直达每个仓库。
 - 已删除旧的 `.banner.svg` 与 `.github/footer.svg`（含过期数字或未被引用）；不要再加回固定业绩数字的旧图。
 - 贡献贪吃蛇继续由 `snake.yml` 生成到 `output` 分支，在 README 末尾的折叠块中展示。
 
@@ -24,6 +24,7 @@
 - `README.md` / `README.zh.md` 中 `<!-- featured-projects:start -->` 与 `<!-- featured-projects:end -->` 之间的内容由 `Serennity007/repo-catalog` 的 `scripts/featured_projects.py` 根据 `data/projects.json` 生成。
 - 两份 README 必须各保留恰好一对有序标记；当前放在末尾折叠块 `Maintenance shortlist` / `维护短名单` 内，目录仍由该脚本维护。外部同步前先拉取本仓库最新 main，避免覆盖手工排版。
 - 同步后检查：折叠块内仍是脚本生成的 Markdown 表格，`details` 外壳和 `summary` 不被替换。
+- 本仓库同时有其他定期更新（例如 AI 合集清单的新增条目）会直接提交到 main。每次动手前先 `git pull --rebase origin main`，只改自己负责的区块，推送前复查 diff；不要用旧副本强推覆盖新合集。
 
 ## 已核对事实（2026-12-26）
 
@@ -35,5 +36,5 @@
 - **awesome-agent-memory**：33 个条目、实时链接检查、9 项测试；描述为记忆层、时序图谱、评测基准与论文双语合集。
 - **taotao-futures-research**：按板块研究期货，公开日线、共同区间/信息时点/样本覆盖、快照校验与可重跑例子。
 - **serenity-stock-rss**：五大主题（美股、AI、半导体、黄金、BTC）财经 RSS，45 个实测源，直接流入 Obsidian；基于 Qiaomu AI RSS 改造。
-- **8 个新 AI 合集共 260 条**：Agent Memory 33、Agent Evals 41、Local AI 39、LLM Reasoning 32、AI Scientists 30、Synthetic Data 31、Agent Protocols 25、Time Series Foundation Models 29；合计 260。更多合集：Agent Interview（242 题 / 162 仓库 / 64 论文）、Agent Security（65 仓库 / 33 论文 / 60+ 红队测试）、CS Fundamentals（68 仓库 / 100 题 / 12 周路线）、Cybersecurity（72 仓库 / 30+ 实验 / 12 周路线）。
+- **11 个新 AI 合集共 345 条**（2026-12-26 晚间更新）：排在最前的三组为 Agent Skill Packs（28 条，官方 SKILL.md 目录与工程/设计/科研/安全技能）、Agent Harnesses（32 条，编码 Agent harness、集群、远程控制与护栏，含 DeepSeek Harness 生态）、Context Engineering（25 条，token 压缩、持久上下文、代码库图谱、检索与规格驱动工作流）；其余八组为 Agent Memory 33、Agent Evals 41、Local AI 39、LLM Reasoning 32、AI Scientists 30、Synthetic Data 31、Agent Protocols 25、Time Series Foundation Models 29。28+32+25+33+41+39+32+30+31+25+29 = 345。更多合集：Agent Interview（242 题 / 162 仓库 / 64 论文）、Agent Security（65 仓库 / 33 论文 / 60+ 红队测试）、CS Fundamentals（68 仓库 / 100 题 / 12 周路线）、Cybersecurity（72 仓库 / 30+ 实验 / 12 周路线）。这 11 个清单的增删由合集更新任务负责，本项目只维护展示排版；若新增条目，先核对对应仓库 README/description 再改数字。
 - **荣誉展示**：华为 ICT 大赛仅展示国家一等奖，不再展示全球赛事三等奖及相关参赛表述（用户 2026-10-24 指示）。国家奖学金、贵州大学人工智能本科排名 1/69、GPA 4.14/5、NUS 交流、雅思 6.5 均沿用既有公开简历口径。

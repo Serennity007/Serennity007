@@ -12,12 +12,7 @@ PDF: [English](https://serennity007.github.io/Serennity007-portfolio/assets/resu
 
 ## Now
 
-<table>
-<tr>
-<td width="57%" valign="top">
 <a href="https://serennity007.github.io/murmurbay/"><img src="assets/murmurbay.jpg" alt="MurmurBay dashboard — verdict 罗生门, 4 believe / 8 doubt, trust map and dispatch feed" width="100%" /></a>
-</td>
-<td width="43%" valign="top">
 
 ### MurmurBay · 呢喃湾
 
@@ -27,12 +22,7 @@ An open-source multi-agent social simulator: 12 residents, 4 curated scenario pa
 
 `JavaScript` · `0 runtime deps` · `35 tests` · `v0.2.0`
 
-**[▶ Try the live bay](https://serennity007.github.io/murmurbay/)**  
-[Source](https://github.com/Serennity007/murmurbay) · [Release notes](https://github.com/Serennity007/murmurbay/releases/tag/v0.2.0)
-
-</td>
-</tr>
-</table>
+**[▶ Try the live bay](https://serennity007.github.io/murmurbay/)** · [Source](https://github.com/Serennity007/murmurbay) · [Release notes](https://github.com/Serennity007/murmurbay/releases/tag/v0.2.0)
 
 ## Research & Background
 
@@ -63,6 +53,8 @@ Selected tools, research workflows and applications. Every card opens the public
 <td width="50%" valign="top"><a href="https://github.com/Serennity007/serenity-stock-rss"><img src="assets/card-stock-rss.svg" alt="serenity-stock-rss — five-theme finance RSS reader for Obsidian" width="100%" /></a></td>
 </tr>
 </table>
+
+**Prefer text?** [MurmurBay](https://github.com/Serennity007/murmurbay) · [awesome-stock-quant-skills](https://github.com/Serennity007/awesome-stock-quant-skills) · [xss-audit-desktop](https://github.com/Serennity007/xss-audit-desktop) · [agent-trace](https://github.com/Serennity007/agent-trace) · [paper-zh-translation](https://github.com/Serennity007/paper-zh-translation) · [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) · [taotao-futures-research](https://github.com/Serennity007/taotao-futures-research) · [serenity-stock-rss](https://github.com/Serennity007/serenity-stock-rss)
 
 More experiments, skills and snapshots live in the [project navigator](https://github.com/Serennity007/repo-catalog) and the [portfolio](https://serennity007.github.io/Serennity007-portfolio/#featured-projects).
 

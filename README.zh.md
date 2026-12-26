@@ -12,12 +12,7 @@ PDF：[中文](https://serennity007.github.io/Serennity007-portfolio/assets/resu
 
 ## 现在
 
-<table>
-<tr>
-<td width="57%" valign="top">
 <a href="https://serennity007.github.io/murmurbay/"><img src="assets/murmurbay.jpg" alt="MurmurBay 推演面板——判词罗生门，4 信 / 8 疑，信任网络与湾内电报" width="100%" /></a>
-</td>
-<td width="43%" valign="top">
 
 ### MurmurBay · 呢喃湾
 
@@ -27,12 +22,7 @@ PDF：[中文](https://serennity007.github.io/Serennity007-portfolio/assets/resu
 
 `JavaScript` · `零运行时依赖` · `35 项测试` · `v0.2.0`
 
-**[▶ 进入线上湾里](https://serennity007.github.io/murmurbay/)**  
-[源码](https://github.com/Serennity007/murmurbay) · [v0.2.0 发布说明](https://github.com/Serennity007/murmurbay/releases/tag/v0.2.0)
-
-</td>
-</tr>
-</table>
+**[▶ 进入线上湾里](https://serennity007.github.io/murmurbay/)** · [源码](https://github.com/Serennity007/murmurbay) · [v0.2.0 发布说明](https://github.com/Serennity007/murmurbay/releases/tag/v0.2.0)
 
 ## 科研与背景
 
@@ -63,6 +53,8 @@ PDF：[中文](https://serennity007.github.io/Serennity007-portfolio/assets/resu
 <td width="50%" valign="top"><a href="https://github.com/Serennity007/serenity-stock-rss"><img src="assets/card-stock-rss.svg" alt="serenity-stock-rss——直接流进 Obsidian 的五主题财经 RSS" width="100%" /></a></td>
 </tr>
 </table>
+
+**更喜欢纯文字？** [MurmurBay](https://github.com/Serennity007/murmurbay) · [awesome-stock-quant-skills](https://github.com/Serennity007/awesome-stock-quant-skills) · [xss-audit-desktop](https://github.com/Serennity007/xss-audit-desktop) · [agent-trace](https://github.com/Serennity007/agent-trace) · [paper-zh-translation](https://github.com/Serennity007/paper-zh-translation) · [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) · [taotao-futures-research](https://github.com/Serennity007/taotao-futures-research) · [serenity-stock-rss](https://github.com/Serennity007/serenity-stock-rss)
 
 更多实验、Skills 与快照见[项目导航](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md)与[作品集](https://serennity007.github.io/Serennity007-portfolio/#featured-projects)。
 
