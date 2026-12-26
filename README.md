@@ -1,6 +1,6 @@
 [English](README.md) | [中文](README.zh.md)
 
-<img src=".github/terminal.svg" width="100%" alt="Terminal card: Zhengtao Liang / Serennity007 — AI researcher and open-source builder. KSEM (CCF-C) paper accepted; Huawei ICT National First Prize; Guizhou University rank 1/69; NUS exchange." />
+<img src=".github/terminal.svg" width="100%" alt="Terminal card: Zhengtao Liang / Serennity007 — AI researcher and open-source builder. KSEM (CCF-C) paper accepted; Huawei ICT National First Prize; National Scholarship; NUS exchange." />
 
 # Zhengtao Liang · `Serennity007`
 

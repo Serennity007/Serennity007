@@ -1,6 +1,6 @@
 [English](README.md) | [中文](README.zh.md)
 
-<img src=".github/terminal.svg" width="100%" alt="终端风格名片：梁正涛 / Serennity007，AI 研究者与开源开发者。KSEM（CCF-C）会议论文已中稿；华为 ICT 大赛国家一等奖；贵州大学专业排名 1/69；新加坡国立大学交流。" />
+<img src=".github/terminal.svg" width="100%" alt="终端风格名片：梁正涛 / Serennity007，AI 研究者与开源开发者。KSEM（CCF-C）会议论文已中稿；华为 ICT 大赛国家一等奖；国家奖学金；新加坡国立大学交流。" />
 
 # 梁正涛 · `Serennity007`
 
