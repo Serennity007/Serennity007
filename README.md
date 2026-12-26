@@ -10,7 +10,7 @@ AI researcher and open-source builder working on agent collaboration, agent safe
 
 **Paper accepted at KSEM (CCF-C)** · Huawei ICT Competition: National First Prize
 
-> 🆕 **New AI collections — 6 lists, 183 entries:** [Agent Memory](https://github.com/Serennity007/awesome-agent-memory) · [Agent Evals](https://github.com/Serennity007/awesome-agent-evals) · [Local AI](https://github.com/Serennity007/awesome-local-ai) · [LLM Reasoning](https://github.com/Serennity007/awesome-llm-reasoning) · [AI Scientists](https://github.com/Serennity007/awesome-ai-scientists) · [Synthetic Data](https://github.com/Serennity007/awesome-synthetic-data).
+> 🆕 **New AI collections — 6 lists, 206 entries:** [Agent Memory](https://github.com/Serennity007/awesome-agent-memory) · [Agent Evals](https://github.com/Serennity007/awesome-agent-evals) · [Local AI](https://github.com/Serennity007/awesome-local-ai) · [LLM Reasoning](https://github.com/Serennity007/awesome-llm-reasoning) · [AI Scientists](https://github.com/Serennity007/awesome-ai-scientists) · [Synthetic Data](https://github.com/Serennity007/awesome-synthetic-data).
 >
 > 🧰 More collections: [Agent Interview](https://github.com/Serennity007/awesome-agent-interview) · [Agent Security](https://github.com/Serennity007/awesome-agent-security) · [CS Fundamentals](https://github.com/Serennity007/awesome-cs-fundamentals) · [Cybersecurity](https://github.com/Serennity007/awesome-cybersecurity).
 
