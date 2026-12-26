@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240" role="img" aria-labelledby="title-stock-rss desc-stock-rss">
+  <title id="title-stock-rss">serenity-stock-rss</title>
+  <desc id="desc-stock-rss">A five-theme finance RSS reader for Obsidian: US stocks, AI, semiconductors, gold and BTC — 45 tested sources in one vault. Derived from Qiaomu AI RSS; built for a calm daily reading flow.</desc>
+  <defs>
+    <clipPath id="clip-stock-rss"><rect width="600" height="240" rx="18"/></clipPath>
+    <linearGradient id="bg-stock-rss" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1928"/><stop offset="1" stop-color="#080f19"/></linearGradient>
+    <linearGradient id="edge-stock-rss" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f472b6" stop-opacity=".9"/><stop offset="1" stop-color="#38bdf8" stop-opacity=".35"/></linearGradient>
+    <radialGradient id="glow-stock-rss" cx="86%" cy="28%" r="62%"><stop offset="0" stop-color="#f472b6" stop-opacity=".16"/><stop offset=".58" stop-color="#f472b6" stop-opacity=".04"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid-stock-rss" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#e2e8f0" stroke-opacity=".032" stroke-width="1"/></pattern>
+  </defs>
+  <g clip-path="url(#clip-stock-rss)">
+    <rect width="600" height="240" fill="url(#bg-stock-rss)"/>
+    <rect width="600" height="240" fill="url(#grid-stock-rss)"/>
+    <rect width="600" height="240" fill="url(#glow-stock-rss)"/>
+    <rect x="0" y="0" width="220" height="2" fill="url(#edge-stock-rss)"/>
+    <text x="26" y="34" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.25" fill="#f472b6">08 / PERSONAL TOOLING · OBSIDIAN RSS</text>
+    <circle cx="563" cy="28" r="13" fill="#0d1a2a" stroke="#33475f" stroke-width="1.2"/>
+    <path d="M558 33 L568 23 M561.5 23 H568 V29.5" fill="none" stroke="#dbe7f3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="26" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-.4" fill="#f3f7fb">serenity-stock-rss</text>
+    <text x="26" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13" fill="#a9bacc">A five-theme finance RSS reader for Obsidian: US stocks, AI,</text><text x="26" y="125.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13" fill="#a9bacc">semiconductors, gold and BTC — 45 tested sources in one vault.</text><text x="26" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13" fill="#a9bacc">Derived from Qiaomu AI RSS; built for a calm daily reading flow.</text>
+    <rect x="26" y="176" width="66" height="24" rx="7" fill="#f472b6" fill-opacity=".1" stroke="#f472b6" stroke-opacity=".38" stroke-width="1"/><text x="59" y="192" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" font-weight="600" letter-spacing=".8" fill="#f472b6">5 THEMES</text><rect x="99" y="176" width="78" height="24" rx="7" fill="#f472b6" fill-opacity=".1" stroke="#f472b6" stroke-opacity=".38" stroke-width="1"/><text x="138" y="192" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" font-weight="600" letter-spacing=".8" fill="#f472b6">45 SOURCES</text><rect x="184" y="176" width="66" height="24" rx="7" fill="#f472b6" fill-opacity=".1" stroke="#f472b6" stroke-opacity=".38" stroke-width="1"/><text x="217" y="192" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" font-weight="600" letter-spacing=".8" fill="#f472b6">OBSIDIAN</text>
+    <text x="26" y="222" font-family="JetBrains Mono, Consolas, monospace" font-size="9.2" letter-spacing=".2" fill="#6f8399">github.com/Serennity007/serenity-stock-rss</text>
+    <g transform="translate(516 124)">
+        <circle r="71" fill="#f472b6" fill-opacity=".06"/>
+        <g fill="none" stroke="#f472b6" stroke-width="3.2" stroke-linecap="round">
+          <path d="M-34 26 A 44 44 0 0 1 10-18" opacity=".45"/>
+          <path d="M-34 8 A 26 26 0 0 1 -8-18" opacity=".72"/>
+          <path d="M-34-10 A 8 8 0 0 1 -26-18" opacity=".95"/>
+        </g>
+        <circle cx="-32" cy="-18" r="5" fill="#f472b6"/>
+        <g fill="#0b1727" stroke="#38bdf8" stroke-width="1.6">
+          <circle cx="30" cy="-34" r="6" stroke="#f472b6"/><circle cx="54" cy="-12" r="6" stroke="#38bdf8"/><circle cx="54" cy="24" r="6" stroke="#f472b6"/><circle cx="22" cy="46" r="6" stroke="#38bdf8"/><circle cx="-8" cy="38" r="5" stroke="#f472b6"/>
+        </g>
+        <path d="M30-34 L54-12 L54 24 L22 46" fill="none" stroke="#38bdf8" stroke-opacity=".5" stroke-width="1.3"/>
+        <path d="M-12 62 Q16 50 38 58 T72 52" fill="none" stroke="#38bdf8" stroke-opacity=".4" stroke-width="1.5"/></g>
+  </g>
+  <rect x=".75" y=".75" width="598.5" height="238.5" rx="18" fill="none" stroke="#223247" stroke-width="1.5"/>
+</svg>

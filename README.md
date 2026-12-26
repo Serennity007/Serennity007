@@ -1,39 +1,125 @@
 [English](README.md) | [中文](README.zh.md)
 
-<img src=".github/terminal.svg" width="100%" alt="Zhengtao Liang · AI research and open-source engineering" />
+<img src=".github/terminal.svg" width="100%" alt="Terminal card: Zhengtao Liang / Serennity007 — AI researcher and open-source builder. KSEM (CCF-C) paper accepted; Huawei ICT National First Prize; Guizhou University rank 1/69; NUS exchange." />
 
-# Zhengtao Liang | AI Research & Open-Source Engineering
+# Zhengtao Liang · `Serennity007`
 
-**[Project navigator](https://github.com/Serennity007/repo-catalog)** · [Browse by task](https://github.com/Serennity007/repo-catalog#start-with-a-task) · [完整中文导航](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md)
+AI researcher and open-source builder. I work on agent collaboration, agent safety, and multimodal LLM safety — and turn research questions into tools people can run.
 
-AI researcher and open-source builder working on agent collaboration, agent safety, and multimodal large language model safety. I build developer tools and applications.
+[Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [Résumé (EN)](https://serennity007.github.io/Serennity007-portfolio/resume-en.html) · [简历 (中文)](https://serennity007.github.io/Serennity007-portfolio/resume.html) · [Project navigator](https://github.com/Serennity007/repo-catalog) · [Email](mailto:1392452425a@gmail.com)
 
-**Paper accepted at KSEM (CCF-C)** · Huawei ICT Competition: National First Prize
+PDF: [English](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-EN.pdf) · [中文](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-ZH.pdf)
 
-> 🆕 **New AI collections — 8 lists, 260 entries:** [Agent Memory](https://github.com/Serennity007/awesome-agent-memory) · [Agent Evals](https://github.com/Serennity007/awesome-agent-evals) · [Local AI](https://github.com/Serennity007/awesome-local-ai) · [LLM Reasoning](https://github.com/Serennity007/awesome-llm-reasoning) · [AI Scientists](https://github.com/Serennity007/awesome-ai-scientists) · [Synthetic Data](https://github.com/Serennity007/awesome-synthetic-data) · [Agent Protocols](https://github.com/Serennity007/awesome-agent-protocols) · [Time Series Foundation Models](https://github.com/Serennity007/awesome-time-series-foundation-models).
->
-> 🧰 More collections: [Agent Interview](https://github.com/Serennity007/awesome-agent-interview) · [Agent Security](https://github.com/Serennity007/awesome-agent-security) · [CS Fundamentals](https://github.com/Serennity007/awesome-cs-fundamentals) · [Cybersecurity](https://github.com/Serennity007/awesome-cybersecurity).
+## Now
 
-[Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [中文简历](https://serennity007.github.io/Serennity007-portfolio/resume.html) · [English Resume](https://serennity007.github.io/Serennity007-portfolio/resume-en.html) · [Email](mailto:1392452425a@gmail.com)
+<table>
+<tr>
+<td width="57%" valign="top">
+<a href="https://serennity007.github.io/murmurbay/"><img src="assets/murmurbay.jpg" alt="MurmurBay dashboard — verdict 罗生门, 4 believe / 8 doubt, trust map and dispatch feed" width="100%" /></a>
+</td>
+<td width="43%" valign="top">
 
-Download: [中文 PDF](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-ZH.pdf) · [English PDF](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-EN.pdf)
+### MurmurBay · 呢喃湾
+
+**One sentence in, a bay of self-interested residents out.**
+
+An open-source multi-agent social simulator: 12 residents, 4 curated scenario packs, a 24-seed **Parallel Bays** scan and counterfactual stones. Zero runtime dependencies, deterministic by seed, portable field reports — and optional LLM voices that never change the verdict.
+
+`JavaScript` · `0 runtime deps` · `35 tests` · `v0.2.0`
+
+**[▶ Try the live bay](https://serennity007.github.io/murmurbay/)**  
+[Source](https://github.com/Serennity007/murmurbay) · [Release notes](https://github.com/Serennity007/murmurbay/releases/tag/v0.2.0)
+
+</td>
+</tr>
+</table>
 
 ## Research & Background
 
-- **KSEM · CCF-C**: Paper accepted. [CCF classification](https://www.ccf.org.cn/c/2017-04-25/592085.shtml).
-- **Research**: agent collaboration, agent safety, and multimodal large language model safety.
-- **Education**: B.S. in AI, Guizhou University; rank **1/69**, GPA **4.14/5**.
-- **Honors & international experience**: National Scholarship; Huawei ICT National First Prize; NUS exchange; IELTS 6.5.
+- **Publication** — paper accepted at KSEM (CCF-C) ([CCF classification](https://www.ccf.org.cn/c/2017-04-25/592085.shtml)).
+- **Research** — agent collaboration, agent safety, and multimodal LLM safety.
+- **Education** — B.S. in AI, Guizhou University; rank **1/69**, GPA **4.14/5**.
+- **Honors & exchange** — National Scholarship; Huawei ICT Competition **National First Prize**; NUS exchange; IELTS 6.5.
 
-## Featured: AI Stock Screening & Quant Research Toolchain
+## Eight builds to start with
 
-**[34 original Skills · 36 Python scripts](https://github.com/Serennity007/awesome-stock-quant-skills)** — source inventory checked on 2026-11-24.
+Selected tools, research workflows and applications. Every card opens the public source; first-run guides live in the [project navigator](https://github.com/Serennity007/repo-catalog).
 
-- Developed 34 original Agent Skills and 36 Python scripts implementing 23 investment-method reference frameworks across value, growth, momentum, macro cycles and allocation.
-- Combined financial screening, factor scoring, cross-framework consensus and cost-aware backtesting, with component scores, turnover, holding details and input hashes.
-- The project's [validation record](https://github.com/Serennity007/awesome-stock-quant-skills/blob/main/docs/validation.md) documents 112 passing local tests; a one-command offline demo produces reports, CSVs and logs.
-- Retrieved real FY2021–2025 financials for 600519 with AKShare 1.19.3 on 2026-10-24.
-- [Project walkthrough](https://serennity007.github.io/Serennity007-portfolio/project-quant.html) · [Run the offline demo](https://github.com/Serennity007/awesome-stock-quant-skills/blob/main/docs/quickstart.md) · [Validation record](https://github.com/Serennity007/awesome-stock-quant-skills/blob/main/docs/validation.md) · [Original live-data record](https://github.com/Serennity007/awesome-stock-quant-skills/blob/c46da26575289ddaab5587d31e7f718f9ac22a2e/examples/verification/2026-10-24/buffett-check.json)
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/murmurbay"><img src="assets/card-murmurbay.svg" alt="MurmurBay — zero-dependency multi-agent social simulator" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/awesome-stock-quant-skills"><img src="assets/card-quant.svg" alt="awesome-stock-quant-skills — Agent Skills and Python for quant research" width="100%" /></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/xss-audit-desktop"><img src="assets/card-xss-audit.svg" alt="xss-audit-desktop — bilingual source-code security review desktop app and CLI" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/agent-trace"><img src="assets/card-agent-trace.svg" alt="agent-trace — local token, tool and cost analytics for coding agents" width="100%" /></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/paper-zh-translation"><img src="assets/card-paper-zh.svg" alt="paper-zh-translation — layout-aware PDF Chinese translation Skill" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/awesome-agent-memory"><img src="assets/card-agent-memory.svg" alt="awesome-agent-memory — bilingual map of memory layers, benchmarks and papers" width="100%" /></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/taotao-futures-research"><img src="assets/card-futures.svg" alt="taotao-futures-research — reproducible sector-based futures research" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/serenity-stock-rss"><img src="assets/card-stock-rss.svg" alt="serenity-stock-rss — five-theme finance RSS reader for Obsidian" width="100%" /></a></td>
+</tr>
+</table>
+
+More experiments, skills and snapshots live in the [project navigator](https://github.com/Serennity007/repo-catalog) and the [portfolio](https://serennity007.github.io/Serennity007-portfolio/#featured-projects).
+
+## AI collections
+
+**Eight new bilingual maps · 260 entries** — link-checked, with original work and references kept separate.
+
+| Agents & safety | Models, data & infrastructure |
+| --- | --- |
+| [**Agent Memory**](https://github.com/Serennity007/awesome-agent-memory) · 33 entries — layers, temporal graphs, benchmarks & papers | [**Local AI**](https://github.com/Serennity007/awesome-local-ai) · 39 entries — runtimes, desktop apps, on-device inference |
+| [**Agent Evals**](https://github.com/Serennity007/awesome-agent-evals) · 41 entries — benchmarks, evaluation frameworks & observability | [**LLM Reasoning**](https://github.com/Serennity007/awesome-llm-reasoning) · 32 entries — reasoning models, RLVR, inference-time compute |
+| [**Agent Protocols**](https://github.com/Serennity007/awesome-agent-protocols) · 25 entries — MCP, A2A, ACP, AG-UI & AP2 | [**AI Scientists**](https://github.com/Serennity007/awesome-ai-scientists) · 30 entries — autonomous research, deep research, benchmarks |
+| [**Synthetic Data**](https://github.com/Serennity007/awesome-synthetic-data) · 31 entries — generation, curation, labeling & evaluation | [**Time Series Foundation Models**](https://github.com/Serennity007/awesome-time-series-foundation-models) · 29 entries — models, libraries & benchmarks |
+
+**More collections**
+
+| Agents & careers | CS & security |
+| --- | --- |
+| [**Agent Interview**](https://github.com/Serennity007/awesome-agent-interview) · 242 questions, 162 repos, 64 papers | [**CS Fundamentals**](https://github.com/Serennity007/awesome-cs-fundamentals) · 68 repos, 100 questions, 12-week roadmap |
+| [**Agent Security**](https://github.com/Serennity007/awesome-agent-security) · 65 repos, 33 papers, 60+ red-team tests | [**Cybersecurity**](https://github.com/Serennity007/awesome-cybersecurity) · 72 repos, 30+ labs, 12-week roadmap |
+
+## CLI tools
+
+| Tool | What it does | Run |
+| --- | --- | --- |
+| [agent-trace](https://github.com/Serennity007/agent-trace) | Token, tool and cost analytics from local coding-agent sessions | `npx @liangzhengtao/agent-trace` |
+| [git-format](https://github.com/Serennity007/git-format) | Rule-based Conventional Commits formatting with type and scope detection | `npx @liangzhengtao/git-format --dry-run` |
+| [ai-commit](https://github.com/Serennity007/ai-commit) | Generate a Conventional Commit message from a Git diff — no API key | `npx @liangzhengtao/commit-ai` |
+| [vibe-check](https://github.com/Serennity007/vibe-check) | Score project AI-readiness (0–100) and audit Cursor / Claude / Copilot setup | `npx @liangzhengtao/vibe-check` |
+
+## Engineering focus
+
+- **AI / data** — Python · PyTorch · Transformers · RAG · Milvus · pandas
+- **Applications** — TypeScript · JavaScript · React · Flask · FastAPI · SQLite
+- **Workflows** — Git · Node.js CLI · Agent Skills · GitHub Actions · zero-dependency web front ends
+
+## GitHub signal
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg" />
+  <img src="assets/stats-dark.svg" alt="GitHub stats card for Serennity007: followers, stars, forks, public repositories and top languages; refreshed daily" width="100%" />
+</picture>
+
+<details>
+<summary><strong>Contribution activity</strong> — the snake that eats my commit graph</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Serennity007/Serennity007@output/animal-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Serennity007/Serennity007@output/animal-snake.svg" />
+  <img alt="Animated GitHub contribution graph snake" src="https://cdn.jsdelivr.net/gh/Serennity007/Serennity007@output/animal-snake-dark.svg" width="100%" />
+</picture>
+
+</details>
+
+<details>
+<summary><strong>Maintenance shortlist</strong> — six focus projects with first-run guides (auto-synced)</summary>
 
 <!-- featured-projects:start -->
 ## Six projects to start with
@@ -52,32 +138,8 @@ Selected maintenance priorities. Open each first-run guide for inputs, outputs, 
 [Portfolio / 作品集](https://serennity007.github.io/Serennity007-portfolio/#featured-projects) · [All projects / 全量索引](https://github.com/Serennity007/repo-catalog)
 <!-- featured-projects:end -->
 
-## CLI Tools
-
-| Tool | Purpose | Command |
-|---|---|---|
-| [agent-trace](https://github.com/Serennity007/agent-trace) | Local agent session analytics | `npx @liangzhengtao/agent-trace` |
-| [git-format](https://github.com/Serennity007/git-format) | Rule-based commit message formatting | `npx @liangzhengtao/git-format --dry-run` |
-| [ai-commit](https://github.com/Serennity007/ai-commit) | Generate messages from Git diffs | `npx @liangzhengtao/commit-ai` |
-| [vibe-check](https://github.com/Serennity007/vibe-check) | Check AI coding configuration | `npx @liangzhengtao/vibe-check` |
-
-## Engineering Focus
-
-**AI / Data**: Python · PyTorch · Transformers · RAG · Milvus · pandas<br>
-**Applications**: TypeScript · JavaScript · React · Flask · FastAPI · SQLite<br>
-**Workflows**: Git · Node.js CLI · Agent Skills · GitHub Actions
-
-<details>
-<summary>GitHub activity</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Serennity007/Serennity007@output/animal-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Serennity007/Serennity007@output/animal-snake.svg" />
-  <img alt="GitHub contribution animation" src="https://cdn.jsdelivr.net/gh/Serennity007/Serennity007@output/animal-snake-dark.svg" width="100%" />
-</picture>
-
 </details>
 
 ---
 
-Interested in research collaboration or AI engineering? Reach me at [1392452425a@gmail.com](mailto:1392452425a@gmail.com).
+Open to research collaboration and AI engineering conversations — [1392452425a@gmail.com](mailto:1392452425a@gmail.com). Stats and the project shortlist refresh automatically; everything else here is hand-built.

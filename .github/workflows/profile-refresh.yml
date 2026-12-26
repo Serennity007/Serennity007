@@ -1,0 +1,38 @@
+name: Refresh profile stats
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily, UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Rebuild GitHub signal cards
+        run: node scripts/refresh_profile_stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_LOGIN: Serennity007
+
+      - name: Commit updated cards when numbers changed
+        run: |
+          if git diff --quiet -- assets/stats-dark.svg assets/stats-light.svg; then
+            echo "Stats already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-dark.svg assets/stats-light.svg
+          git commit -m "chore: refresh GitHub profile stats"
+          git push

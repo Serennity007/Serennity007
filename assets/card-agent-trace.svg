@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240" role="img" aria-labelledby="title-agent-trace desc-agent-trace">
+  <title id="title-agent-trace">agent-trace</title>
+  <desc id="desc-agent-trace">See where your coding agent's tokens go. Local analytics for Claude, Cursor and Kimi Code: tokens, tool health, cost estimate. One command, local logs, no dashboard account.</desc>
+  <defs>
+    <clipPath id="clip-agent-trace"><rect width="600" height="240" rx="18"/></clipPath>
+    <linearGradient id="bg-agent-trace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1928"/><stop offset="1" stop-color="#080f19"/></linearGradient>
+    <linearGradient id="edge-agent-trace" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa" stop-opacity=".9"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".35"/></linearGradient>
+    <radialGradient id="glow-agent-trace" cx="86%" cy="28%" r="62%"><stop offset="0" stop-color="#a78bfa" stop-opacity=".16"/><stop offset=".58" stop-color="#a78bfa" stop-opacity=".04"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <pattern id="grid-agent-trace" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#e2e8f0" stroke-opacity=".032" stroke-width="1"/></pattern>
+  </defs>
+  <g clip-path="url(#clip-agent-trace)">
+    <rect width="600" height="240" fill="url(#bg-agent-trace)"/>
+    <rect width="600" height="240" fill="url(#grid-agent-trace)"/>
+    <rect width="600" height="240" fill="url(#glow-agent-trace)"/>
+    <rect x="0" y="0" width="220" height="2" fill="url(#edge-agent-trace)"/>
+    <text x="26" y="34" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.25" fill="#a78bfa">04 / DEVTOOLS · AGENT OBSERVABILITY</text>
+    <circle cx="563" cy="28" r="13" fill="#0d1a2a" stroke="#33475f" stroke-width="1.2"/>
+    <path d="M558 33 L568 23 M561.5 23 H568 V29.5" fill="none" stroke="#dbe7f3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="26" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-.4" fill="#f3f7fb">agent-trace</text>
+    <text x="26" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13" fill="#a9bacc">See where your coding agent's tokens go. Local analytics for</text><text x="26" y="125.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13" fill="#a9bacc">Claude, Cursor and Kimi Code: tokens, tool health, cost estimate.</text><text x="26" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13" fill="#a9bacc">One command, local logs, no dashboard account.</text>
+    <rect x="26" y="176" width="37" height="24" rx="7" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".38" stroke-width="1"/><text x="44.5" y="192" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" font-weight="600" letter-spacing=".8" fill="#a78bfa">CLI</text><rect x="70" y="176" width="72" height="24" rx="7" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".38" stroke-width="1"/><text x="106" y="192" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" font-weight="600" letter-spacing=".8" fill="#a78bfa">npx READY</text><rect x="149" y="176" width="78" height="24" rx="7" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".38" stroke-width="1"/><text x="188" y="192" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" font-weight="600" letter-spacing=".8" fill="#a78bfa">LOCAL LOGS</text>
+    <text x="26" y="222" font-family="JetBrains Mono, Consolas, monospace" font-size="9.2" letter-spacing=".2" fill="#6f8399">github.com/Serennity007/agent-trace</text>
+    <g transform="translate(516 124)">
+        <rect x="-68" y="-52" width="136" height="104" rx="13" fill="#091320" stroke="#334155" stroke-width="1.5"/>
+        <line x1="-68" y1="-30" x2="68" y2="-30" stroke="#334155" stroke-width="1"/>
+        <circle cx="-55" cy="-41" r="3.2" fill="#f87171"/><circle cx="-45" cy="-41" r="3.2" fill="#fbbf24"/><circle cx="-35" cy="-41" r="3.2" fill="#34d399"/>
+        <g fill="#22d3ee" fill-opacity=".78">
+          <rect x="-52" y="2" width="8" height="26" rx="2"/><rect x="-38" y="-10" width="8" height="38" rx="2"/><rect x="-24" y="-18" width="8" height="46" rx="2"/><rect x="-10" y="-4" width="8" height="32" rx="2"/>
+        </g>
+        <g fill="#a78bfa" fill-opacity=".82">
+          <rect x="6" y="-24" width="8" height="52" rx="2"/><rect x="20" y="-12" width="8" height="40" rx="2"/><rect x="34" y="4" width="8" height="24" rx="2"/><rect x="48" y="-6" width="8" height="34" rx="2"/>
+        </g>
+        <path d="M-54 18 L-38 0 L-24-12 L-8-4 L8-28 L22-16 L38 10 L52-12 L64-4" fill="none" stroke="#f8fafc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+        <rect x="-58" y="40" width="45" height="5" rx="2.5" fill="#334155"/><rect x="38" y="40" width="24" height="5" rx="2.5" fill="#a78bfa" fill-opacity=".7"/></g>
+  </g>
+  <rect x=".75" y=".75" width="598.5" height="238.5" rx="18" fill="none" stroke="#223247" stroke-width="1.5"/>
+</svg>

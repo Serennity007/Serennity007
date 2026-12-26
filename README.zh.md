@@ -1,39 +1,125 @@
 [English](README.md) | [中文](README.zh.md)
 
-<img src=".github/terminal.svg" width="100%" alt="Zhengtao Liang · AI research and open-source engineering" />
+<img src=".github/terminal.svg" width="100%" alt="终端风格名片：梁正涛 / Serennity007，AI 研究者与开源开发者。KSEM（CCF-C）会议论文已中稿；华为 ICT 大赛国家一等奖；贵州大学专业排名 1/69；新加坡国立大学交流。" />
 
-# 梁正涛 | AI 研究与开源工程
+# 梁正涛 · `Serennity007`
 
-**[开源项目导航](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md)** · [按用途找工具](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md#按用途直达) · [全部公开仓库分类](https://github.com/Serennity007/repo-catalog/blob/main/docs/catalog.md)
+AI 研究者与开源开发者。关注智能体协作、智能体安全与多模态大模型安全，也把研究问题做成别人能直接跑起来的工具。
 
-AI 研究者与开源开发者，关注智能体协作研究、智能体安全与多模态大模型安全研究，同时开发 AI 工具和应用系统。
+[作品集](https://serennity007.github.io/Serennity007-portfolio/) · [中文简历](https://serennity007.github.io/Serennity007-portfolio/resume.html) · [Résumé (EN)](https://serennity007.github.io/Serennity007-portfolio/resume-en.html) · [项目导航](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md) · [Email](mailto:1392452425a@gmail.com)
 
-**KSEM（CCF-C）会议论文已中稿** · 华为 ICT 大赛国家一等奖
+PDF：[中文](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-ZH.pdf) · [English](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-EN.pdf)
 
-> 🆕 **新的 AI 合集 —— 8 个清单、260 条：** [Agent 记忆](https://github.com/Serennity007/awesome-agent-memory) · [Agent 评测](https://github.com/Serennity007/awesome-agent-evals) · [本地 AI](https://github.com/Serennity007/awesome-local-ai) · [LLM 推理](https://github.com/Serennity007/awesome-llm-reasoning) · [AI 科学家](https://github.com/Serennity007/awesome-ai-scientists) · [合成数据](https://github.com/Serennity007/awesome-synthetic-data) · [Agent 协议](https://github.com/Serennity007/awesome-agent-protocols) · [时间序列基础模型](https://github.com/Serennity007/awesome-time-series-foundation-models)。
->
-> 🧰 更多合集：[Agent 面试](https://github.com/Serennity007/awesome-agent-interview) · [Agent 安全](https://github.com/Serennity007/awesome-agent-security) · [CS 基础](https://github.com/Serennity007/awesome-cs-fundamentals) · [网络安全](https://github.com/Serennity007/awesome-cybersecurity)。
+## 现在
 
-[作品集](https://serennity007.github.io/Serennity007-portfolio/) · [中文简历](https://serennity007.github.io/Serennity007-portfolio/resume.html) · [English Resume](https://serennity007.github.io/Serennity007-portfolio/resume-en.html) · [Email](mailto:1392452425a@gmail.com)
+<table>
+<tr>
+<td width="57%" valign="top">
+<a href="https://serennity007.github.io/murmurbay/"><img src="assets/murmurbay.jpg" alt="MurmurBay 推演面板——判词罗生门，4 信 / 8 疑，信任网络与湾内电报" width="100%" /></a>
+</td>
+<td width="43%" valign="top">
 
-直接下载：[中文 PDF](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-ZH.pdf) · [English PDF](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-EN.pdf)
+### MurmurBay · 呢喃湾
+
+**丢一句话进湾里，看它被传成什么。**
+
+开源多智能体舆论沙盘：12 位居民、4 套精选场景、24 个邻近种子的**平行湾宇宙**与反事实石头。零运行时依赖，同种子可复现，可一键带走田野报告；可选 LLM 配音只改台词，不改判词。
+
+`JavaScript` · `零运行时依赖` · `35 项测试` · `v0.2.0`
+
+**[▶ 进入线上湾里](https://serennity007.github.io/murmurbay/)**  
+[源码](https://github.com/Serennity007/murmurbay) · [v0.2.0 发布说明](https://github.com/Serennity007/murmurbay/releases/tag/v0.2.0)
+
+</td>
+</tr>
+</table>
 
 ## 科研与背景
 
-- **KSEM · CCF-C**: 会议论文已中稿。[CCF 会议分类](https://www.ccf.org.cn/c/2017-04-25/592085.shtml)。
-- **研究方向**: 智能体协作研究、智能体安全、多模态大模型安全研究。
-- **教育背景**: 贵州大学人工智能本科，专业排名 **1/69**，GPA **4.14/5**。
-- **荣誉与交流**: 国家奖学金；华为 ICT 国家一等奖；新加坡国立大学交流；雅思 6.5。
+- **论文** — KSEM（CCF-C）会议论文已中稿（[CCF 会议分类](https://www.ccf.org.cn/c/2017-04-25/592085.shtml)）。
+- **研究方向** — 智能体协作、智能体安全、多模态大模型安全。
+- **教育背景** — 贵州大学人工智能本科；专业排名 **1/69**，GPA **4.14/5**。
+- **荣誉与交流** — 国家奖学金；华为 ICT 大赛 **国家一等奖**；新加坡国立大学交流；雅思 6.5。
 
-## 重点项目：AI 选股与量化投研工具链
+## 八个可以直接上手的项目
 
-**[34 个原创 Skills · 36 个 Python 脚本](https://github.com/Serennity007/awesome-stock-quant-skills)** — 2026-11-24 核对源码清单。
+人工选出的工具、研究工作流与应用项目。点卡片直达公开源码；首次运行指南在[项目导航](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md)里。
 
-- 自主开发 34 个原创 Agent Skills、36 个 Python 脚本，实现 23 套投资方法参考框架，覆盖价值、成长、动量、宏观周期与资产配置。
-- 串联财务筛选、因子评分、跨框架共识与含成本回测，输出分项得分、换手、持仓明细和输入哈希。
-- 项目[验证记录](https://github.com/Serennity007/awesome-stock-quant-skills/blob/main/docs/validation.md)记录了 112 项本地测试通过；一条命令运行离线示例，生成报告、CSV 与日志。
-- 真实取数：2026-10-24 使用 AKShare 1.19.3 完成 600519 筛选，覆盖 2021–2025 年报。
-- [项目拆解与实测](https://serennity007.github.io/Serennity007-portfolio/project-quant.html) · [运行离线演示](https://github.com/Serennity007/awesome-stock-quant-skills/blob/main/docs/quickstart.md) · [验证记录](https://github.com/Serennity007/awesome-stock-quant-skills/blob/main/docs/validation.md) · [真实取数原始记录](https://github.com/Serennity007/awesome-stock-quant-skills/blob/c46da26575289ddaab5587d31e7f718f9ac22a2e/examples/verification/2026-10-24/buffett-check.json)
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/murmurbay"><img src="assets/card-murmurbay.svg" alt="MurmurBay——零依赖多智能体舆论沙盘" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/awesome-stock-quant-skills"><img src="assets/card-quant.svg" alt="awesome-stock-quant-skills——面向量化投研的 Agent Skills 与 Python 工具链" width="100%" /></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/xss-audit-desktop"><img src="assets/card-xss-audit.svg" alt="xss-audit-desktop——桌面端与 CLI 的源码安全审查工具" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/agent-trace"><img src="assets/card-agent-trace.svg" alt="agent-trace——编码 Agent 的本地 token、工具与成本分析" width="100%" /></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/paper-zh-translation"><img src="assets/card-paper-zh.svg" alt="paper-zh-translation——保留版面坐标的论文 PDF 中文翻译 Skill" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/awesome-agent-memory"><img src="assets/card-agent-memory.svg" alt="awesome-agent-memory——Agent 记忆层、时序图谱、基准与论文双语合集" width="100%" /></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/taotao-futures-research"><img src="assets/card-futures.svg" alt="taotao-futures-research——按板块研究期货的可复现实例" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/serenity-stock-rss"><img src="assets/card-stock-rss.svg" alt="serenity-stock-rss——直接流进 Obsidian 的五主题财经 RSS" width="100%" /></a></td>
+</tr>
+</table>
+
+更多实验、Skills 与快照见[项目导航](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md)与[作品集](https://serennity007.github.io/Serennity007-portfolio/#featured-projects)。
+
+## AI 合集
+
+**8 个新的双语清单 · 260 条** —— 链接逐项检查，原创实现与参考来源分开标注。
+
+| 智能体与安全 | 模型、数据与基础设施 |
+| --- | --- |
+| [**Agent 记忆**](https://github.com/Serennity007/awesome-agent-memory) · 33 条 —— 记忆层、时序图谱、基准与论文 | [**本地 AI**](https://github.com/Serennity007/awesome-local-ai) · 39 条 —— 运行时、桌面应用、端侧推理 |
+| [**Agent 评测**](https://github.com/Serennity007/awesome-agent-evals) · 41 条 —— 基准、评测框架与可观测性 | [**LLM 推理**](https://github.com/Serennity007/awesome-llm-reasoning) · 32 条 —— 推理模型、RLVR、推理时计算 |
+| [**Agent 协议**](https://github.com/Serennity007/awesome-agent-protocols) · 25 条 —— MCP、A2A、ACP、AG-UI 与 AP2 | [**AI 科学家**](https://github.com/Serennity007/awesome-ai-scientists) · 30 条 —— 自主研究、深度研究与科学基准 |
+| [**合成数据**](https://github.com/Serennity007/awesome-synthetic-data) · 31 条 —— 生成、筛选、标注与评估 | [**时间序列基础模型**](https://github.com/Serennity007/awesome-time-series-foundation-models) · 29 条 —— 模型、库与基准 |
+
+**更多合集**
+
+| 智能体与求职 | 计算机基础与安全 |
+| --- | --- |
+| [**Agent 面试**](https://github.com/Serennity007/awesome-agent-interview) · 242 题、162 个仓库、64 篇论文 | [**CS 基础**](https://github.com/Serennity007/awesome-cs-fundamentals) · 68 个仓库、100 题、12 周路线 |
+| [**Agent 安全**](https://github.com/Serennity007/awesome-agent-security) · 65 个仓库、33 篇论文、60+ 红队测试 | [**网络安全**](https://github.com/Serennity007/awesome-cybersecurity) · 72 个仓库、30+ 实验、12 周路线 |
+
+## CLI 工具
+
+| 工具 | 用途 | 使用入口 |
+| --- | --- | --- |
+| [agent-trace](https://github.com/Serennity007/agent-trace) | 从本地编码 Agent 会话查看 token、工具调用与成本估算 | `npx @liangzhengtao/agent-trace` |
+| [git-format](https://github.com/Serennity007/git-format) | 按规则格式化 Conventional Commits，自动识别 type 与 scope | `npx @liangzhengtao/git-format --dry-run` |
+| [ai-commit](https://github.com/Serennity007/ai-commit) | 根据 Git diff 生成 Conventional Commit 提交信息，无需 API Key | `npx @liangzhengtao/commit-ai` |
+| [vibe-check](https://github.com/Serennity007/vibe-check) | 给项目 AI 就绪度打分（0–100），审计 Cursor / Claude / Copilot 配置 | `npx @liangzhengtao/vibe-check` |
+
+## 工程能力
+
+- **AI / Data** — Python · PyTorch · Transformers · RAG · Milvus · pandas
+- **Applications** — TypeScript · JavaScript · React · Flask · FastAPI · SQLite
+- **Workflows** — Git · Node.js CLI · Agent Skills · GitHub Actions · 零依赖 Web 前端
+
+## GitHub 信号
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg" />
+  <img src="assets/stats-dark.svg" alt="Serennity007 的 GitHub 数据卡：关注者、Star、Fork、公开仓库与主要语言，每日自动刷新" width="100%" />
+</picture>
+
+<details>
+<summary><strong>GitHub 活跃记录</strong> —— 吃掉我提交格子的贪吃蛇</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Serennity007/Serennity007@output/animal-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Serennity007/Serennity007@output/animal-snake.svg" />
+  <img alt="GitHub 贡献日历贪吃蛇动画" src="https://cdn.jsdelivr.net/gh/Serennity007/Serennity007@output/animal-snake-dark.svg" width="100%" />
+</picture>
+
+</details>
+
+<details>
+<summary><strong>维护短名单</strong> —— 六个重点项目的首次运行指南（自动同步）</summary>
 
 <!-- featured-projects:start -->
 ## 从六个代表项目开始
@@ -52,32 +138,8 @@ AI 研究者与开源开发者，关注智能体协作研究、智能体安全�
 [Portfolio / 作品集](https://serennity007.github.io/Serennity007-portfolio/#featured-projects) · [All projects / 全量索引](https://github.com/Serennity007/repo-catalog)
 <!-- featured-projects:end -->
 
-## CLI 工具
-
-| 工具 | 用途 | 使用入口 |
-|---|---|---|
-| [agent-trace](https://github.com/Serennity007/agent-trace) | 本地 Agent 会话分析 | `npx @liangzhengtao/agent-trace` |
-| [git-format](https://github.com/Serennity007/git-format) | 按规则生成规范提交信息 | `npx @liangzhengtao/git-format --dry-run` |
-| [ai-commit](https://github.com/Serennity007/ai-commit) | 根据 Git diff 生成提交信息 | `npx @liangzhengtao/commit-ai` |
-| [vibe-check](https://github.com/Serennity007/vibe-check) | 检查 AI 编码配置 | `npx @liangzhengtao/vibe-check` |
-
-## 工程能力
-
-**AI / Data**: Python · PyTorch · Transformers · RAG · Milvus · pandas<br>
-**Applications**: TypeScript · JavaScript · React · Flask · FastAPI · SQLite<br>
-**Workflows**: Git · Node.js CLI · Agent Skills · GitHub Actions
-
-<details>
-<summary>GitHub 活跃记录</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Serennity007/Serennity007@output/animal-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Serennity007/Serennity007@output/animal-snake.svg" />
-  <img alt="GitHub contribution animation" src="https://cdn.jsdelivr.net/gh/Serennity007/Serennity007@output/animal-snake-dark.svg" width="100%" />
-</picture>
-
 </details>
 
 ---
 
-科研合作与 AI 工程交流： [1392452425a@gmail.com](mailto:1392452425a@gmail.com).
+科研合作与 AI 工程交流：[1392452425a@gmail.com](mailto:1392452425a@gmail.com)。数据卡与维护短名单自动刷新，其余内容手工维护。

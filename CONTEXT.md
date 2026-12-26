@@ -2,18 +2,38 @@
 
 本仓库维护 GitHub Profile README；作品集与简历仓库为 `Serennity007/Serennity007-portfolio`，网址为 https://serennity007.github.io/Serennity007-portfolio/ 。
 
-- 受众：实习/校招面试官、开源用户与科研合作者。首屏突出研究背景、论文与项目入口。
-- 论文：README 统一写“KSEM（CCF-C）会议论文 1 篇”。2026-10-26 起公开副本按用户指示注明录用状态（“Paper accepted at KSEM (CCF-C)” / “会议论文已中稿”），可继续沿用；不写题目、年份、作者排序。不将研究经历与这篇论文自行绑定。
-- 项目：优先展示有实际源码与功能的公开项目；区分原创、收录与快照，演示合成数据须标明。
-- 规模：不把仓库数量写成完整项目数量，不以占位仓库、fork 或镜像充当原创成果。历史 324/340 等固定数字停止作为个人业绩使用。
-- 语言：README.md 英文、README.zh.md 中文，语义与项目顺序保持一致。
+- 受众：实习/校招面试官、开源用户与科研合作者。首屏（`.github/terminal.svg` + 简介 + Now 区块）突出研究背景、论文、最新旗舰项目与作品集入口。
+- 论文：README 统一写“KSEM（CCF-C）会议论文 1 篇”。公开副本按用户指示注明录用状态（“Paper accepted at KSEM (CCF-C)” / “会议论文已中稿”），可继续沿用；不写题目、年份、作者排序。不将研究经历与这篇论文自行绑定。
+- 项目：优先展示有实际源码与功能的公开项目；区分原创、收录与快照，演示合成数据须标明。`serenity-stock-rss` 基于 Qiaomu AI RSS 改造，不能写成从零独立实现全部阅读器。
+- 规模：不把仓库数量写成完整项目数量，不以占位仓库、fork 或镜像充当原创成果。历史 324/340、“35 Projects / 200+ Skills / 285+ Prompts”、“60+ open-source projects” 等固定数字停止作为个人业绩使用。数据卡只把公开仓库数标为 `PUBLIC REPOS`，脚注明确包含工具、合集与快照，不是独立产品数量。
+- 语言：`README.md` 英文、`README.zh.md` 中文，结构、项目顺序、数字与链接保持一致（卡片 SVG 内文为英文，两份 README 共用同一组卡片）。
 - 技术描述以仓库源码、README 和文档为依据；不编写用户规模、性能提升或收益率。
 
-历史语言决策见 [ADR 0001](docs/adr/0001-language-reduction-en-zh.md)。
+## 视觉
 
-- 视觉：按用户最新要求恢复极客风格；GitHub 首屏使用 `.github/terminal.svg`，作品集为深色终端与青色强调的版本。
+- 极客风：深色终端卡片 + 青色 `#22d3ee` / 紫色 `#a78bfa` / 琥珀色 `#fbbf24` 强调，与作品集深色终端、青色强调保持一致。
+- 首屏：`.github/terminal.svg`（1200×360，终端窗口风格，左侧姓名/角色/研究方向/在维护项目，右侧 `SELECTED SIGNALS` 四项：KSEM、华为 ICT、贵州大学、NUS 交流；全部文字静态可见，仅光标与状态点做轻量动画）。
+- 项目卡片：`assets/card-*.svg`（600×240，八张），由 `node scripts/build_project_cards.mjs` 生成；改文案或加项目时改该脚本并重新运行。卡片统一深色，在 GitHub 明暗主题下都可读，每张图整体链接到对应仓库。
+- 数据卡：`assets/stats-dark.svg` / `assets/stats-light.svg`，由 `node scripts/refresh_profile_stats.mjs` 从公开 GitHub API 生成；GitHub Actions `profile-refresh.yml` 每日自动刷新并在数字变化时提交。统计口径：仅本人原创、非 fork 的公开仓库；`FOLLOWERS` 取用户数据，`STARS` / `FORKS` 为原创仓库求和，`PUBLIC REPOS` 为原创非 fork 仓库数，`TOP LANGUAGES` 按拥有该语言的原创仓库数量排序取前五。
+- Now 区块配图：`assets/murmurbay.jpg`（1240×820），取自 https://serennity007.github.io/murmurbay/ 的 seed 42 推演面板。
+- 已删除旧的 `.banner.svg` 与 `.github/footer.svg`（含过期数字或未被引用）；不要再加回固定业绩数字的旧图。
+- 贡献贪吃蛇继续由 `snake.yml` 生成到 `output` 分支，在 README 末尾的折叠块中展示。
 
-- 选股项目（2026-10-24 核对）：41 Stars、8 Forks；增强版提交 c46da26575289ddaab5587d31e7f718f9ac22a2e 有 30 个原创 Skill、35 项行为测试与 AKShare 1.19.3 单股真实取数记录。规模与实测链接指向增强版；主分支与增强版的内容不要混用。实测表示取数和计算验证，不表示实盘收益。
-- 新增代表项目 serenity-stock-rss 与飞书摘要工具；财经阅读器基于 Qiaomu AI RSS 改造，不能声称从零独立实现全部阅读器。
+## 自动同步块（不要手改内容）
 
-- 荣誉展示：华为 ICT 大赛仅展示国家一等奖，不再展示全球赛事三等奖及相关参赛表述（用户 2026-10-24 指示）。
+- `README.md` / `README.zh.md` 中 `<!-- featured-projects:start -->` 与 `<!-- featured-projects:end -->` 之间的内容由 `Serennity007/repo-catalog` 的 `scripts/featured_projects.py` 根据 `data/projects.json` 生成。
+- 两份 README 必须各保留恰好一对有序标记；当前放在末尾折叠块 `Maintenance shortlist` / `维护短名单` 内，目录仍由该脚本维护。外部同步前先拉取本仓库最新 main，避免覆盖手工排版。
+- 同步后检查：折叠块内仍是脚本生成的 Markdown 表格，`details` 外壳和 `summary` 不被替换。
+
+## 已核对事实（2026-12-26）
+
+- **MurmurBay v0.2.0**（`Serennity007/murmurbay`）：12 位居民、4 套精选场景（memory-shot / autopods / four-day / ai-maintainer）+ 通用场景、24 个邻近种子的 Parallel Bays 扫描、6 块反事实石头、35 项测试、零运行时依赖、可选 LLM 仅配音不改判词；线上 https://serennity007.github.io/murmurbay/ 。卡片上的 35 tests、v0.2.0、live demo 以该仓库当时的 README / `package.json` 为准。
+- **awesome-stock-quant-skills**：2026-12-26 读取主分支 README，写明 **38 original Skills · 23 investment-method reference frameworks · 40 Python scripts · 202 passing local tests**；同时有 16 个第三方来源目录（225 个 vendored `SKILL.md`），原创实现、第三方快照与外链分开维护，不能混算。此前 30 Skills/35 tests、34 Skills/36 scripts/112 tests 都是旧快照，不再用于 README 或卡片；星数 Fork 数用动态数据卡，不写死在正文。
+- **xss-audit-desktop**：桌面应用 + CLI；公开 GitHub 仓库导入、JS/TS/Python AST 有限流向证据、本地 triage、HTML/SARIF 报告、可选用自己的 API Key 做 AI 复核。
+- **agent-trace**：本地编码 Agent 会话用量分析（Claude / Cursor / Kimi Code）；`npx @liangzhengtao/agent-trace`。
+- **paper-zh-translation**：行级坐标抽段、逐页 JSON、原框位写回、双栏/图表/公式位置保持，附排版坑清单与端到端自检。
+- **awesome-agent-memory**：33 个条目、实时链接检查、9 项测试；描述为记忆层、时序图谱、评测基准与论文双语合集。
+- **taotao-futures-research**：按板块研究期货，公开日线、共同区间/信息时点/样本覆盖、快照校验与可重跑例子。
+- **serenity-stock-rss**：五大主题（美股、AI、半导体、黄金、BTC）财经 RSS，45 个实测源，直接流入 Obsidian；基于 Qiaomu AI RSS 改造。
+- **8 个新 AI 合集共 260 条**：Agent Memory 33、Agent Evals 41、Local AI 39、LLM Reasoning 32、AI Scientists 30、Synthetic Data 31、Agent Protocols 25、Time Series Foundation Models 29；合计 260。更多合集：Agent Interview（242 题 / 162 仓库 / 64 论文）、Agent Security（65 仓库 / 33 论文 / 60+ 红队测试）、CS Fundamentals（68 仓库 / 100 题 / 12 周路线）、Cybersecurity（72 仓库 / 30+ 实验 / 12 周路线）。
+- **荣誉展示**：华为 ICT 大赛仅展示国家一等奖，不再展示全球赛事三等奖及相关参赛表述（用户 2026-10-24 指示）。国家奖学金、贵州大学人工智能本科排名 1/69、GPA 4.14/5、NUS 交流、雅思 6.5 均沿用既有公开简历口径。

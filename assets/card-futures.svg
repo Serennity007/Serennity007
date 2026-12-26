@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240" role="img" aria-labelledby="title-futures desc-futures">
+  <title id="title-futures">taotao-futures-research</title>
+  <desc id="desc-futures">Sector-based futures research with public daily bars, explicit common windows and snapshot checks. Real data records and rerunnable examples make the calculation itself reviewable.</desc>
+  <defs>
+    <clipPath id="clip-futures"><rect width="600" height="240" rx="18"/></clipPath>
+    <linearGradient id="bg-futures" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1928"/><stop offset="1" stop-color="#080f19"/></linearGradient>
+    <linearGradient id="edge-futures" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fb923c" stop-opacity=".9"/><stop offset="1" stop-color="#38bdf8" stop-opacity=".35"/></linearGradient>
+    <radialGradient id="glow-futures" cx="86%" cy="28%" r="62%"><stop offset="0" stop-color="#fb923c" stop-opacity=".16"/><stop offset=".58" stop-color="#fb923c" stop-opacity=".04"/><stop offset="1" stop-color="#fb923c" stop-opacity="0"/></radialGradient>
+    <pattern id="grid-futures" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#e2e8f0" stroke-opacity=".032" stroke-width="1"/></pattern>
+  </defs>
+  <g clip-path="url(#clip-futures)">
+    <rect width="600" height="240" fill="url(#bg-futures)"/>
+    <rect width="600" height="240" fill="url(#grid-futures)"/>
+    <rect width="600" height="240" fill="url(#glow-futures)"/>
+    <rect x="0" y="0" width="220" height="2" fill="url(#edge-futures)"/>
+    <text x="26" y="34" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.25" fill="#fb923c">07 / MARKET RESEARCH · REPRODUCIBLE NOTES</text>
+    <circle cx="563" cy="28" r="13" fill="#0d1a2a" stroke="#33475f" stroke-width="1.2"/>
+    <path d="M558 33 L568 23 M561.5 23 H568 V29.5" fill="none" stroke="#dbe7f3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="26" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="-.4" fill="#f3f7fb">taotao-futures-research</text>
+    <text x="26" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13" fill="#a9bacc">Sector-based futures research with public daily bars, explicit</text><text x="26" y="125.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13" fill="#a9bacc">common windows and snapshot checks. Real data records and</text><text x="26" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13" fill="#a9bacc">rerunnable examples make the calculation itself reviewable.</text>
+    <rect x="26" y="176" width="55" height="24" rx="7" fill="#fb923c" fill-opacity=".1" stroke="#fb923c" stroke-opacity=".38" stroke-width="1"/><text x="53.5" y="192" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" font-weight="600" letter-spacing=".8" fill="#fb923c">PYTHON</text><rect x="88" y="176" width="101" height="24" rx="7" fill="#fb923c" fill-opacity=".1" stroke="#fb923c" stroke-opacity=".38" stroke-width="1"/><text x="138.5" y="192" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" font-weight="600" letter-spacing=".8" fill="#fb923c">COMMON WINDOWS</text><rect x="196" y="176" width="78" height="24" rx="7" fill="#fb923c" fill-opacity=".1" stroke="#fb923c" stroke-opacity=".38" stroke-width="1"/><text x="235" y="192" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" font-weight="600" letter-spacing=".8" fill="#fb923c">RERUNNABLE</text>
+    <text x="26" y="222" font-family="JetBrains Mono, Consolas, monospace" font-size="9.2" letter-spacing=".2" fill="#6f8399">github.com/Serennity007/taotao-futures-research</text>
+    <g transform="translate(516 124)">
+        <g stroke="#cbd5e1" stroke-opacity=".09"><path d="M-68-44 H68 M-68-14 H68 M-68 16 H68 M-68 46 H68"/><path d="M-50-56 V58 M-18-56 V58 M14-56 V58 M46-56 V58"/></g>
+        <path d="M-64 42 L-64 30 L-42 30 L-42 16 L-22 16 L-22 25 L-2 25 L-2 2 L18 2 L18-12 L38-12 L38-24 L58-24 L58-40 L68-40 V58 H-64 Z" fill="#fb923c" fill-opacity=".14"/>
+        <path d="M-64 42 L-64 30 L-42 30 L-42 16 L-22 16 L-22 25 L-2 25 L-2 2 L18 2 L18-12 L38-12 L38-24 L58-24 L58-40 L68-40" fill="none" stroke="#fb923c" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+        <g fill="#38bdf8" fill-opacity=".65">
+          <rect x="-57" y="20" width="8" height="30" rx="2"/><rect x="-31" y="6" width="8" height="42" rx="2"/><rect x="-9" y="-8" width="8" height="48" rx="2"/><rect x="27" y="-22" width="8" height="42" rx="2"/><rect x="49" y="-30" width="8" height="38" rx="2"/>
+        </g>
+        <g fill="#f8fafc"><circle cx="-42" cy="16" r="2.6"/><circle cx="-2" cy="2" r="2.6"/><circle cx="38" cy="-12" r="2.6"/><circle cx="58" cy="-24" r="2.6"/></g></g>
+  </g>
+  <rect x=".75" y=".75" width="598.5" height="238.5" rx="18" fill="none" stroke="#223247" stroke-width="1.5"/>
+</svg>
