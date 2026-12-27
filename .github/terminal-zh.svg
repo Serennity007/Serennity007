@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">梁正涛 / Serennity007 — AI 研究者与开源开发者</title>
+  <desc id="heroDesc">终端风格中文名片。梁正涛，AI 研究者与开源开发者，关注智能体协作、智能体安全与多模态大模型安全。KSEM（CCF-C）：1 篇论文已中稿。华为 ICT 大赛国家一等奖。国家奖学金。新加坡国立大学交流，雅思 6.5。持续构建中，最新作品 MurmurBay v0.2.0。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e1d2e"/>
+      <stop offset=".55" stop-color="#091321"/>
+      <stop offset="1" stop-color="#070d16"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="86%" cy="0%" r="62%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".22"/>
+      <stop offset=".55" stop-color="#22d3ee" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="4%" cy="100%" r="58%">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset=".55" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity=".35"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#dbeafe" stroke-opacity=".03" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="360" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <rect width="1200" height="360" fill="url(#glowA)"/>
+    <rect width="1200" height="360" fill="url(#glowB)"/>
+    <rect x="0" y="0" width="270" height="2.5" fill="url(#edge)"/>
+
+    <!-- window bar -->
+    <circle cx="27" cy="23" r="5.2" fill="#ff5f57"/>
+    <circle cx="46" cy="23" r="5.2" fill="#febc2e"/>
+    <circle cx="65" cy="23" r="5.2" fill="#28c840"/>
+    <text x="86" y="28" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="12.5" fill="#7389a0">zhengtao@lab — zsh</text>
+    <text x="1174" y="28" text-anchor="end" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing=".6" fill="#526980">~/profile/README.zh.md</text>
+    <line x1="18" y1="44" x2="1182" y2="44" stroke="#dbeafe" stroke-opacity=".09"/>
+
+    <!-- left: whoami + focus -->
+    <text x="40" y="80" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="13.5"><tspan fill="#22d3ee">$</tspan><tspan fill="#e2e8f0"> whoami</tspan></text>
+    <text x="38" y="140" font-family="'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="56" font-weight="900" letter-spacing="-1.5" fill="#f8fafc">梁正涛<tspan dx="18" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="18" font-weight="500" letter-spacing="0" fill="#22d3ee">/ Serennity007</tspan></text>
+    <text x="41" y="174" font-family="'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" letter-spacing=".3"><tspan fill="#22d3ee">AI 研究者</tspan><tspan fill="#64748b">  ·  </tspan><tspan fill="#e2e8f0">开源开发者</tspan></text>
+    <text x="41" y="200" font-family="'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" letter-spacing=".25" fill="#93a9c0">智能体协作  ·  智能体安全  ·  多模态大模型安全</text>
+
+    <line x1="40" y1="218" x2="752" y2="218" stroke="#dbeafe" stroke-opacity=".09"/>
+
+    <!-- left: shipping list -->
+    <text x="40" y="243" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="12.5"><tspan fill="#22d3ee">$</tspan><tspan fill="#cbd5e1"> ls ~/shipping</tspan></text>
+    <text x="40" y="267" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="12.5"><tspan fill="#fbbf24" font-weight="600">murmurbay/</tspan><tspan fill="#cbd5e1">   agent-trace/   xss-audit-desktop/   paper-zh-translation/</tspan></text>
+    <rect x="570" y="255" width="8" height="15" rx="1.5" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.48;.5;1" dur="1.15s" repeatCount="indefinite"/>
+    </rect>
+    <text x="40" y="300" font-family="'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" letter-spacing=".15"><tspan fill="#64748b" font-family="JetBrains Mono, monospace"># </tspan><tspan fill="#7f96ad">把研究问题，做成别人能直接跑起来的工具。</tspan></text>
+
+    <!-- right: selected signals -->
+    <rect x="788" y="64" width="376" height="192" rx="16" fill="#0b1728" fill-opacity=".82" stroke="#243b54" stroke-width="1.3"/>
+    <text x="808" y="88" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="9.4" font-weight="700" letter-spacing="1.2" fill="#22d3ee">SELECTED SIGNALS</text>
+    <text x="1144" y="88" text-anchor="end" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.4" letter-spacing="1" fill="#5d748b">研究信号</text>
+    <line x1="808" y1="101" x2="1144" y2="101" stroke="#dbeafe" stroke-opacity=".1"/>
+    <line x1="976" y1="112" x2="976" y2="240" stroke="#dbeafe" stroke-opacity=".1"/>
+    <line x1="808" y1="174" x2="1144" y2="174" stroke="#dbeafe" stroke-opacity=".1"/>
+
+    <text x="808" y="125" font-family="JetBrains Mono, 'Cascadia Code', Consolas, 'Noto Sans SC', monospace" font-size="8.8" letter-spacing=".75" fill="#748ca5">KSEM · CCF-C</text>
+    <text x="808" y="149" font-family="'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" fill="#f1f5f9"><tspan fill="#fbbf24">1</tspan> 篇论文已中稿</text>
+
+    <text x="994" y="125" font-family="JetBrains Mono, 'Cascadia Code', Consolas, 'Noto Sans SC', monospace" font-size="8.8" letter-spacing=".75" fill="#748ca5">华为 ICT</text>
+    <text x="994" y="149" font-family="'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" fill="#f1f5f9">国家一等奖</text>
+
+    <text x="808" y="198" font-family="'Noto Sans SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.2" letter-spacing="1.1" fill="#748ca5">荣誉</text>
+    <text x="808" y="222" font-family="'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" fill="#f1f5f9">国家奖学金</text>
+
+    <text x="994" y="198" font-family="JetBrains Mono, 'Cascadia Code', Consolas, 'Noto Sans SC', monospace" font-size="8.8" letter-spacing=".75" fill="#748ca5">NUS 交流</text>
+    <text x="994" y="222" font-family="'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" fill="#f1f5f9">雅思 <tspan fill="#a78bfa">6.5</tspan></text>
+
+    <!-- status under panel -->
+    <circle cx="797" cy="278" r="3.7" fill="#22d3ee">
+      <animate attributeName="opacity" values=".95;.3;.95" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="808" y="281" font-family="JetBrains Mono, 'Cascadia Code', Consolas, 'Noto Sans SC', monospace" font-size="9.6" font-weight="600" letter-spacing=".9"><tspan fill="#b6c9dc">STATUS  /  </tspan><tspan fill="#22d3ee">持续构建中</tspan></text>
+    <text x="790" y="301" font-family="JetBrains Mono, 'Cascadia Code', Consolas, 'Noto Sans SC', monospace" font-size="9.2" letter-spacing=".45"><tspan fill="#6f859b">LATEST SHIP  /  </tspan><tspan fill="#fbbf24">murmurbay v0.2.0</tspan></text>
+
+    <!-- ticker -->
+    <line x1="40" y1="324" x2="1160" y2="324" stroke="#dbeafe" stroke-opacity=".09"/>
+    <text x="40" y="345" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="10.2" letter-spacing="1.4" fill="#657b92">开源项目  /  AI 研究  /  智能体系统  /  开发者工具</text>
+    <text x="1160" y="345" text-anchor="end" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="9.2" letter-spacing=".45" fill="#8fa8bf">github.com/Serennity007</text>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="358.5" rx="20" fill="none" stroke="#263a52" stroke-width="1.5"/>
+</svg>

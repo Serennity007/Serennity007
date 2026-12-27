@@ -1,6 +1,6 @@
 [English](README.md) | [中文](README.zh.md)
 
-<img src=".github/terminal.svg" width="100%" alt="终端风格名片：梁正涛 / Serennity007，AI 研究者与开源开发者。KSEM（CCF-C）会议论文已中稿；华为 ICT 大赛国家一等奖；国家奖学金；新加坡国立大学交流。" />
+<img src=".github/terminal-zh.svg" width="100%" alt="终端风格名片：梁正涛 / Serennity007，AI 研究者与开源开发者。KSEM（CCF-C）会议论文已中稿；华为 ICT 大赛国家一等奖；国家奖学金；新加坡国立大学交流。" />
 
 # 梁正涛 · `Serennity007`
 
@@ -37,20 +37,20 @@ PDF：[中文](https://serennity007.github.io/Serennity007-portfolio/assets/resu
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Serennity007/murmurbay"><img src="assets/card-murmurbay.svg" alt="MurmurBay——零依赖多智能体舆论沙盘" width="100%" /></a></td>
-<td width="50%" valign="top"><a href="https://github.com/Serennity007/awesome-stock-quant-skills"><img src="assets/card-quant.svg" alt="awesome-stock-quant-skills——面向量化投研的 Agent Skills 与 Python 工具链" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/murmurbay"><img src="assets/card-murmurbay-zh.svg" alt="MurmurBay——零依赖多智能体舆论沙盘" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/awesome-stock-quant-skills"><img src="assets/card-quant-zh.svg" alt="awesome-stock-quant-skills——面向量化投研的 Agent Skills 与 Python 工具链" width="100%" /></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Serennity007/xss-audit-desktop"><img src="assets/card-xss-audit.svg" alt="xss-audit-desktop——桌面端与 CLI 的源码安全审查工具" width="100%" /></a></td>
-<td width="50%" valign="top"><a href="https://github.com/Serennity007/agent-trace"><img src="assets/card-agent-trace.svg" alt="agent-trace——编码 Agent 的本地 token、工具与成本分析" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/xss-audit-desktop"><img src="assets/card-xss-audit-zh.svg" alt="xss-audit-desktop——桌面端与 CLI 的源码安全审查工具" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/agent-trace"><img src="assets/card-agent-trace-zh.svg" alt="agent-trace——编码 Agent 的本地 token、工具与成本分析" width="100%" /></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Serennity007/paper-zh-translation"><img src="assets/card-paper-zh.svg" alt="paper-zh-translation——保留版面坐标的论文 PDF 中文翻译 Skill" width="100%" /></a></td>
-<td width="50%" valign="top"><a href="https://github.com/Serennity007/awesome-agent-memory"><img src="assets/card-agent-memory.svg" alt="awesome-agent-memory——Agent 记忆层、时序图谱、基准与论文双语合集" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/paper-zh-translation"><img src="assets/card-paper-zh-cn.svg" alt="paper-zh-translation——保留版面坐标的论文 PDF 中文翻译 Skill" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/awesome-agent-memory"><img src="assets/card-agent-memory-zh.svg" alt="awesome-agent-memory——Agent 记忆层、时序图谱、基准与论文双语合集" width="100%" /></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Serennity007/taotao-futures-research"><img src="assets/card-futures.svg" alt="taotao-futures-research——按板块研究期货的可复现实例" width="100%" /></a></td>
-<td width="50%" valign="top"><a href="https://github.com/Serennity007/serenity-stock-rss"><img src="assets/card-stock-rss.svg" alt="serenity-stock-rss——直接流进 Obsidian 的五主题财经 RSS" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/taotao-futures-research"><img src="assets/card-futures-zh.svg" alt="taotao-futures-research——按板块研究期货的可复现实例" width="100%" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Serennity007/serenity-stock-rss"><img src="assets/card-stock-rss-zh.svg" alt="serenity-stock-rss——直接流进 Obsidian 的五主题财经 RSS" width="100%" /></a></td>
 </tr>
 </table>
 

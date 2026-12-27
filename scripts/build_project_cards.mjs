@@ -147,6 +147,83 @@ const cards = [
   }
 ];
 
+// Chinese-language copies for the same eight cards (README.zh.md).
+// They keep the repository titles, order, motifs, accent colours and facts.
+const zhCopy = {
+  murmurbay: {
+    kicker: '01 / 旗舰项目 · 多智能体舆论沙盘',
+    desc: [
+      '丢一句话进湾里，看十二位各怀心事的居民把它传成什么。',
+      '4 套精选场景、24 个邻近种子的平行湾宇宙与反事实石头。',
+      '零运行时依赖；可选 LLM 配音只改台词，不改判词。'
+    ],
+    chips: ['在线试玩', '零运行时依赖', '35 项测试']
+  },
+  quant: {
+    kicker: '02 / 量化研究 · AGENT SKILLS',
+    desc: [
+      '把投研做成 Agent Skills 与 Python：财务筛选、因子排序、',
+      '多框架共识与含成本回测，串成可复核的研究流程。',
+      '38 个原创 Skills · 40 个脚本 · 一条命令跑离线示例。'
+    ],
+    chips: ['38 个 SKILLS', '40 个脚本', '202 项测试']
+  },
+  'xss-audit': {
+    kicker: '03 / 安全审计 · 源码审查',
+    desc: [
+      '中英双语的桌面应用与 CLI：导入公开 GitHub 仓库，',
+      '用 JS/TS/Python AST 保留有限流向证据，本地 triage，',
+      '输出 HTML / SARIF 报告，可选自带 Key 的 AI 复核。'
+    ],
+    chips: ['桌面 + CLI', 'AST 流向', 'SARIF']
+  },
+  'agent-trace': {
+    kicker: '04 / 开发者工具 · AGENT 可观测性',
+    desc: [
+      '看清编码 Agent 的 token 花在哪：本地分析 Claude、',
+      'Cursor、Kimi Code 会话的用量、工具健康与成本估算。',
+      '一条命令读本地日志，不需要账号或看板。'
+    ],
+    chips: ['CLI', 'npx 即用', '本地日志']
+  },
+  'paper-zh': {
+    kicker: '05 / 科研工具 · PDF 版面',
+    desc: [
+      '保留版面坐标的论文中文翻译 Skill：把已有译文逐页写回',
+      '原始 PDF，双栏、图表与公式位置不动。',
+      '附 13 个排版坑清单与端到端自检。'
+    ],
+    chips: ['PDF 坐标', 'SKILL', '端到端自检']
+  },
+  'agent-memory': {
+    kicker: '06 / 双语合集 · AGENT 记忆',
+    desc: [
+      'Agent 记忆层、时序图谱、评测基准与论文的双语地图，',
+      '33 个条目，逐项检查链接，附 9 项测试。',
+      '写给正在设计“Agent 该记住什么、忘记什么”的人。'
+    ],
+    chips: ['33 个条目', '中英双语', '链接检查']
+  },
+  futures: {
+    kicker: '07 / 市场研究 · 可复现实例',
+    desc: [
+      '按板块研究期货：公开日线取数、共同区间与信息时点、',
+      '快照校验，附实际取数记录与可重跑例子。',
+      '让计算过程本身可被复核，而不只是结论。'
+    ],
+    chips: ['PYTHON', '共同区间', '可重跑']
+  },
+  'stock-rss': {
+    kicker: '08 / 个人工具 · OBSIDIAN RSS',
+    desc: [
+      '直接流进 Obsidian 的五主题财经 RSS：美股、AI、',
+      '半导体、黄金与 BTC，45 个实测源装进一个库。',
+      '基于 Qiaomu AI RSS 改造，为安静的每日阅读而做。'
+    ],
+    chips: ['5 大主题', '45 个源', 'OBSIDIAN']
+  }
+};
+
 function esc(value) {
   return String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
@@ -270,43 +347,65 @@ function motif(name, a, b) {
   }
 }
 
-function buildCard(card) {
+function visualUnits(text) {
+  let units = 0;
+  for (const ch of String(text)) {
+    units += /[\u2014\u2018-\u201F\u2E80-\u9FFF\uF900-\uFAFF\uFF00-\uFFEF\u3000-\u303F]/.test(ch) ? 1 : 0.55;
+  }
+  return units;
+}
+
+function buildCard(card, { lang = 'en', idSuffix = '' } = {}) {
   const { slug, repo = card.slug, kicker, title, titleSize, desc, chips, accent: a, accent2: b, motif: motifName } = card;
+  const idBase = idSuffix ? `${slug}-${idSuffix}` : slug;
+  const isZh = lang === 'zh';
+  const SANS_EN = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif";
+  const SANS_ZH = "'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif";
+  const MONO = "JetBrains Mono, 'Cascadia Code', Consolas, 'Noto Sans SC', monospace";
+  const textFont = isZh ? SANS_ZH : SANS_EN;
+  const lineHeight = isZh ? 22 : 20.5;
+
   for (const line of desc) {
-    if (line.length > 65) throw new Error(`${slug}: description line is ${line.length} chars (max 65): ${line}`);
+    if (isZh && visualUnits(line) > 30.5) {
+      throw new Error(`${slug}-zh: description line is ${visualUnits(line).toFixed(1)} units (max 30.5): ${line}`);
+    }
+    if (!isZh && line.length > 65) {
+      throw new Error(`${slug}: description line is ${line.length} chars (max 65): ${line}`);
+    }
   }
   let chipX = 26;
   const chipMarkup = chips.map((chip) => {
-    const width = Math.round(chip.length * 5.8 + 20);
+    const width = Math.round(isZh ? visualUnits(chip) * 10.1 + 20 : chip.length * 5.8 + 20);
     const x = chipX;
     chipX += width + 7;
-    return `<rect x="${x}" y="176" width="${width}" height="24" rx="7" fill="${a}" fill-opacity=".1" stroke="${a}" stroke-opacity=".38" stroke-width="1"/><text x="${x + width / 2}" y="192" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" font-weight="600" letter-spacing=".8" fill="${a}">${esc(chip)}</text>`;
+    return `<rect x="${x}" y="176" width="${width}" height="24" rx="7" fill="${a}" fill-opacity=".1" stroke="${a}" stroke-opacity=".38" stroke-width="1"/><text x="${x + width / 2}" y="192" text-anchor="middle" font-family="${isZh ? SANS_ZH : 'JetBrains Mono, Consolas, monospace'}" font-size="${isZh ? 10.2 : 9}" font-weight="600" letter-spacing="${isZh ? '.2' : '.8'}" fill="${a}">${esc(chip)}</text>`;
   }).join('');
   if (chipX > 448) throw new Error(`${slug}: chips overflow (${chipX}px)`);
 
-  const descMarkup = desc.map((line, index) => (
-    `<text x="26" y="${105 + index * 20.5}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13" fill="#a9bacc">${esc(line)}</text>`
-  )).join('');
+  const descMarkup = desc.map((line, index) => {
+    const y = 105 + index * lineHeight;
+    return `<text x="26" y="${Number.isInteger(y) ? y : y.toFixed(1)}" font-family="${textFont}" font-size="${isZh ? 13.2 : 13}" fill="#a9bacc">${esc(line)}</text>`;
+  }).join('');
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title-${slug} desc-${slug}">
-  <title id="title-${slug}">${esc(title)}</title>
-  <desc id="desc-${slug}">${esc(desc.join(' '))}</desc>
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title-${idBase} desc-${idBase}">
+  <title id="title-${idBase}">${esc(title)}</title>
+  <desc id="desc-${idBase}">${esc(desc.join(isZh ? '' : ' '))}</desc>
   <defs>
-    <clipPath id="clip-${slug}"><rect width="${W}" height="${H}" rx="18"/></clipPath>
-    <linearGradient id="bg-${slug}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1928"/><stop offset="1" stop-color="#080f19"/></linearGradient>
-    <linearGradient id="edge-${slug}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${a}" stop-opacity=".9"/><stop offset="1" stop-color="${b}" stop-opacity=".35"/></linearGradient>
-    <radialGradient id="glow-${slug}" cx="86%" cy="28%" r="62%"><stop offset="0" stop-color="${a}" stop-opacity=".16"/><stop offset=".58" stop-color="${a}" stop-opacity=".04"/><stop offset="1" stop-color="${a}" stop-opacity="0"/></radialGradient>
-    <pattern id="grid-${slug}" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#e2e8f0" stroke-opacity=".032" stroke-width="1"/></pattern>
+    <clipPath id="clip-${idBase}"><rect width="${W}" height="${H}" rx="18"/></clipPath>
+    <linearGradient id="bg-${idBase}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1928"/><stop offset="1" stop-color="#080f19"/></linearGradient>
+    <linearGradient id="edge-${idBase}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${a}" stop-opacity=".9"/><stop offset="1" stop-color="${b}" stop-opacity=".35"/></linearGradient>
+    <radialGradient id="glow-${idBase}" cx="86%" cy="28%" r="62%"><stop offset="0" stop-color="${a}" stop-opacity=".16"/><stop offset=".58" stop-color="${a}" stop-opacity=".04"/><stop offset="1" stop-color="${a}" stop-opacity="0"/></radialGradient>
+    <pattern id="grid-${idBase}" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#e2e8f0" stroke-opacity=".032" stroke-width="1"/></pattern>
   </defs>
-  <g clip-path="url(#clip-${slug})">
-    <rect width="${W}" height="${H}" fill="url(#bg-${slug})"/>
-    <rect width="${W}" height="${H}" fill="url(#grid-${slug})"/>
-    <rect width="${W}" height="${H}" fill="url(#glow-${slug})"/>
-    <rect x="0" y="0" width="220" height="2" fill="url(#edge-${slug})"/>
-    <text x="26" y="34" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.25" fill="${a}">${esc(kicker)}</text>
+  <g clip-path="url(#clip-${idBase})">
+    <rect width="${W}" height="${H}" fill="url(#bg-${idBase})"/>
+    <rect width="${W}" height="${H}" fill="url(#grid-${idBase})"/>
+    <rect width="${W}" height="${H}" fill="url(#glow-${idBase})"/>
+    <rect x="0" y="0" width="220" height="2" fill="url(#edge-${idBase})"/>
+    <text x="26" y="34" font-family="${isZh ? MONO : 'JetBrains Mono, Consolas, monospace'}" font-size="${isZh ? 9.9 : 9.5}" font-weight="600" letter-spacing="${isZh ? '.9' : '1.25'}" fill="${a}">${esc(kicker)}</text>
     <circle cx="563" cy="28" r="13" fill="#0d1a2a" stroke="#33475f" stroke-width="1.2"/>
     <path d="M558 33 L568 23 M561.5 23 H568 V29.5" fill="none" stroke="#dbe7f3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="26" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="${titleSize}" font-weight="800" letter-spacing="-.4" fill="#f3f7fb">${esc(title)}</text>
+    <text x="26" y="77" font-family="${textFont}" font-size="${titleSize}" font-weight="800" letter-spacing="-.4" fill="#f3f7fb">${esc(title)}</text>
     ${descMarkup}
     ${chipMarkup}
     <text x="26" y="222" font-family="JetBrains Mono, Consolas, monospace" font-size="9.2" letter-spacing=".2" fill="#6f8399">github.com/Serennity007/${esc(repo)}</text>
@@ -318,9 +417,21 @@ function buildCard(card) {
 }
 
 mkdirSync(OUT, { recursive: true });
+let written = 0;
 for (const card of cards) {
   const file = path.join(OUT, `card-${card.slug}.svg`);
-  writeFileSync(file, buildCard(card), 'utf8');
-  console.log(`wrote ${path.relative(ROOT, file)} (${Buffer.byteLength(buildCard(card))} bytes)`);
+  const enSvg = buildCard(card, { lang: 'en' });
+  writeFileSync(file, enSvg, 'utf8');
+  console.log(`wrote ${path.relative(ROOT, file)} (${Buffer.byteLength(enSvg)} bytes)`);
+  written += 1;
+
+  const copy = zhCopy[card.slug];
+  if (!copy) throw new Error(`Missing Chinese card copy for ${card.slug}`);
+  const zhSuffix = card.slug.endsWith('-zh') ? 'cn' : 'zh';
+  const zhFile = path.join(OUT, `card-${card.slug}-${zhSuffix}.svg`);
+  const zhSvg = buildCard({ ...card, ...copy }, { lang: 'zh', idSuffix: zhSuffix });
+  writeFileSync(zhFile, zhSvg, 'utf8');
+  console.log(`wrote ${path.relative(ROOT, zhFile)} (${Buffer.byteLength(zhSvg)} bytes)`);
+  written += 1;
 }
-console.log(`Built ${cards.length} project cards.`);
+console.log(`Built ${written} project cards (${cards.length} English + ${cards.length} Chinese).`);

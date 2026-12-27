@@ -2,18 +2,18 @@
 
 本仓库维护 GitHub Profile README；作品集与简历仓库为 `Serennity007/Serennity007-portfolio`，网址为 https://serennity007.github.io/Serennity007-portfolio/ 。
 
-- 受众：实习/校招面试官、开源用户与科研合作者。首屏（`.github/terminal.svg` + 简介 + Now 区块）突出研究背景、论文、最新旗舰项目与作品集入口。
+- 受众：实习/校招面试官、开源用户与科研合作者。首屏（英文 `.github/terminal.svg`、中文 `.github/terminal-zh.svg` + 简介 + Now 区块）突出研究背景、论文、最新旗舰项目与作品集入口。
 - 论文：README 统一写“KSEM（CCF-C）会议论文 1 篇”。公开副本按用户指示注明录用状态（“Paper accepted at KSEM (CCF-C)” / “会议论文已中稿”），可继续沿用；不写题目、年份、作者排序。不将研究经历与这篇论文自行绑定。
 - 项目：优先展示有实际源码与功能的公开项目；区分原创、收录与快照，演示合成数据须标明。`serenity-stock-rss` 基于 Qiaomu AI RSS 改造，不能写成从零独立实现全部阅读器。
 - 规模：不把仓库数量写成完整项目数量，不以占位仓库、fork 或镜像充当原创成果。历史 324/340、“35 Projects / 200+ Skills / 285+ Prompts”、“60+ open-source projects” 等固定数字停止作为个人业绩使用。数据卡只把公开仓库数标为 `PUBLIC REPOS`，脚注明确包含工具、合集与快照，不是独立产品数量。
-- 语言：`README.md` 英文、`README.zh.md` 中文，结构、项目顺序、数字与链接保持一致（卡片 SVG 内文为英文，两份 README 共用同一组卡片）。
+- 语言：`README.md` 英文、`README.zh.md` 中文，结构、项目顺序、数字、链接与事实一致。两份 README 各有本地化首屏（`terminal.svg` / `terminal-zh.svg`）和一套本地化项目卡片（英文 `assets/card-<slug>.svg`，中文 `assets/card-<slug>-zh.svg`；`paper-zh` 的中文版为避免 `zh-zh` 命名为 `assets/card-paper-zh-cn.svg`）。卡片标题保留仓库名，正文、kicker 与 chips 各自本地化；增删项目时中英文两份卡片必须同步更新、顺序一致、事实一致。
 - 技术描述以仓库源码、README 和文档为依据；不编写用户规模、性能提升或收益率。
 
 ## 视觉
 
 - 极客风：深色终端卡片 + 青色 `#22d3ee` / 紫色 `#a78bfa` / 琥珀色 `#fbbf24` 强调，与作品集深色终端、青色强调保持一致。
-- 首屏：`.github/terminal.svg`（1200×360，终端窗口风格，左侧姓名/角色/研究方向/在维护项目，右侧 `SELECTED SIGNALS` 四项：KSEM、华为 ICT、国家奖学金、NUS 交流；全部文字静态可见，仅光标与状态点做轻量动画）。首屏不放院校名称（延续用户此前移除北京理工大学等院校信息的要求）；本科教育经历只保留在 README 的 Education 行，沿用既有“贵州大学人工智能本科、排名 1/69、GPA 4.14/5”口径，不恢复北京理工大学硕士信息。
-- 项目卡片：`assets/card-*.svg`（600×240，八张），由 `node scripts/build_project_cards.mjs` 生成；改文案或加项目时改该脚本并重新运行。卡片统一深色，在 GitHub 明暗主题下都可读，每张图整体链接到对应仓库。
+- 首屏：`.github/terminal.svg`（英文）与 `.github/terminal-zh.svg`（中文），均 1200×360、终端窗口风格，左侧姓名/角色/研究方向/在维护项目，右侧 `SELECTED SIGNALS` 四项：KSEM、华为 ICT、国家奖学金、NUS 交流；中文版使用“梁正涛 / AI 研究者 · 开源开发者 / 1 篇论文已中稿 / 国家一等奖 / 国家奖学金 / 雅思 6.5”等对应译法。全部文字静态可见，仅光标与状态点做轻量动画。首屏不放院校名称（延续用户此前移除北京理工大学等院校信息的要求）；本科教育经历只保留在 README 的 Education 行，沿用既有“贵州大学人工智能本科、排名 1/69、GPA 4.14/5”口径，不恢复北京理工大学硕士信息。
+- 项目卡片：`assets/card-*.svg`（600×240，英文 8 张 + 中文 8 张，共 16 张），由 `node scripts/build_project_cards.mjs` 一次生成；脚本内 `cards` 是英文主数据（仓库、配色、motif），`zhCopy` 是同一组项目的中文对应文案。改文案、加项目或改事实时两套都要改并重新运行；中文文案单行不超过约 30.5 个视觉单位（脚本会校验）。卡片统一深色，在 GitHub 明暗主题下都可读，每张图整体链接到对应仓库。
 - 数据卡：`assets/stats-dark.svg` / `assets/stats-light.svg`，由 `node scripts/refresh_profile_stats.mjs` 从公开 GitHub API 生成；GitHub Actions `profile-refresh.yml` 每日自动刷新并在数字变化时提交。统计口径：仅本人原创、非 fork 的公开仓库；`FOLLOWERS` 取用户数据，`STARS` / `FORKS` 为原创仓库求和，`PUBLIC REPOS` 为原创非 fork 仓库数，`TOP LANGUAGES` 按拥有该语言的原创仓库数量排序取前五。每个 README 的数据卡下方都有一对 `<!-- stats-line:start -->` / `<!-- stats-line:end -->` 标记，脚本会同步写入可读的纯文字版数据（英文 `Live signal:`、中文 `实时数据：`），供手机端与读屏使用；不要手改标记内的数字，保持每份 README 恰好一对有序标记。
 - Now 区块配图：`assets/murmurbay-now.jpg`（1240×620 宽幅），取自 https://serennity007.github.io/murmurbay/ 的 seed 42 推演面板。Now 区块采用单列（全宽配图在上、标题与正文在下），不要改回左右两栏 `<table>`：GitHub 手机端会把右栏挤成约 100px 宽的长条。八张项目卡片保留双列网格作桌面端主视觉，并在卡片下方提供 `Prefer text? / 更喜欢纯文字？` 纯文字链接行，保证手机端与读屏可直达每个仓库。
 - 已删除旧的 `.banner.svg` 与 `.github/footer.svg`（含过期数字或未被引用）；不要再加回固定业绩数字的旧图。
@@ -25,7 +25,7 @@
 - 两份 README 必须各保留恰好一对有序标记；当前放在末尾折叠块 `Maintenance shortlist` / `维护短名单` 内，目录仍由该脚本维护。外部同步前先拉取本仓库最新 main，避免覆盖手工排版。
 - 同步后检查：折叠块内仍是脚本生成的 Markdown 表格，`details` 外壳和 `summary` 不被替换。
 - 本仓库同时有其他定期更新（例如 AI 合集清单的新增条目）会直接提交到 main。每次动手前先 `git pull --rebase origin main`，只改自己负责的区块，推送前复查 diff；不要用旧副本强推覆盖新合集。
-- 自检：`node scripts/check_profile.mjs` 检查本地图片、八张卡片、`featured-projects` 与 `stats-line` 标记、短名单行数/顺序、数据卡与纯文字数据一致、手机端 Now 区块不退回双栏、已移除的院校信息与旧“60+”数字不再出现。`.github/workflows/profile-check.yml` 在 push / PR 时运行该脚本，并重新生成一次卡片后 `git diff --exit-code` 验证生成脚本与已提交资产一致。提交前先本地跑一遍；`profile-refresh.yml` 的自动提交只改统计资产与两个 README 的 `stats-line` 区块。
+- 自检：`node scripts/check_profile.mjs` 检查本地图片、16 张中英文卡片、两套首屏 SVG、`featured-projects` 与 `stats-line` 标记、短名单行数/顺序、数据卡与纯文字数据一致、手机端 Now 区块不退回双栏、已移除的院校信息与旧“60+”数字不再出现。`.github/workflows/profile-check.yml` 在 push / PR 时运行该脚本，并重新生成一次全部卡片后 `git diff --exit-code` 验证生成脚本与已提交资产一致。提交前先本地跑一遍；`profile-refresh.yml` 的自动提交只改统计资产与两个 README 的 `stats-line` 区块。
 
 ## 已核对事实（2026-12-26）
 
