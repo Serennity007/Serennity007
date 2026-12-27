@@ -110,7 +110,7 @@ More experiments, skills and snapshots live in the [project navigator](https://g
 </picture>
 
 <!-- stats-line:start -->
-**Live signal:** 46 followers · 88 stars · 47 forks · 357 original non-fork public repos · top languages: Python 42, JavaScript 18, HTML 6, TypeScript 3, Lean 1.
+**Live signal:** 47 followers · 88 stars · 48 forks · 359 original non-fork public repos · top languages: Python 44, JavaScript 18, HTML 6, TypeScript 3, Lean 1.
 <!-- stats-line:end -->
 
 <details>
