@@ -60,14 +60,15 @@ PDF：[中文](https://serennity007.github.io/Serennity007-portfolio/assets/resu
 
 ## AI 合集
 
-**11 个新的双语清单 · 345 条** —— 由 2026 年增长最快的三层 Agent 主题领衔，全部链接逐项检查，原创实现与参考来源分开标注。
+**13 个新的双语清单 · 400 条** —— 由 2026 年增长最快的 Agent 与创作主题领衔，全部链接逐项检查，原创实现与参考来源分开标注。
 
-### 当下最热：Skills、Harness 与上下文工程
+### 当下最热：Skills、Harness、上下文与创作生产
 
 | Agent Skills | Harness 与上下文 |
 | --- | --- |
 | [**Agent Skill Packs**](https://github.com/Serennity007/awesome-agent-skill-packs) · 28 条 —— 官方 SKILL.md 目录，以及工程、设计、科研与安全技能 | [**Agent Harness**](https://github.com/Serennity007/awesome-agent-harnesses) · 32 条 —— DeepSeek Harness 生态、编码 TUI、集群、远程控制与护栏 |
 | [**上下文工程**](https://github.com/Serennity007/awesome-context-engineering) · 25 条 —— token 压缩、持久上下文、代码库图谱与规格驱动工作流 | |
+| [**生成式 UI**](https://github.com/Serennity007/awesome-generative-ui) · 25 条 —— Agent 前端、生成式 UI 协议、设计工程组件与 AI 设计工作台 | [**AI 创作生产**](https://github.com/Serennity007/awesome-ai-creative-production) · 30 条 —— Agent 视频流水线、代码驱动影视工艺、生成式视频/音频模型与创作运行时 |
 
 ### AI 技术栈的其余层
 

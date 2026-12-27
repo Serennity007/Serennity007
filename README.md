@@ -60,14 +60,15 @@ More experiments, skills and snapshots live in the [project navigator](https://g
 
 ## AI collections
 
-**Eleven new bilingual maps · 345 entries** — led by the three fastest-moving layers of the 2026 agent ecosystem, all link-checked with original work and references kept separate.
+**Thirteen new bilingual maps · 400 entries** — led by the fastest-moving agent and creative layers of 2026, all link-checked with original work and references kept separate.
 
-### Hottest now: skills, harnesses and context
+### Hottest now: skills, harnesses, context and creative production
 
 | Agent skills | Harnesses & context |
 | --- | --- |
 | [**Agent Skill Packs**](https://github.com/Serennity007/awesome-agent-skill-packs) · 28 entries — official SKILL.md catalogs, engineering, design, research & security skills | [**Agent Harnesses**](https://github.com/Serennity007/awesome-agent-harnesses) · 32 entries — DeepSeek Harness wave, coding TUIs, fleets, remote control & guardrails |
 | [**Context Engineering**](https://github.com/Serennity007/awesome-context-engineering) · 25 entries — token compression, persistent context, codebase graphs & spec-driven workflows | |
+| [**Generative UI**](https://github.com/Serennity007/awesome-generative-ui) · 25 entries — agent frontends, generative UI protocols, design-engineering components & AI design workspaces | [**AI Creative Production**](https://github.com/Serennity007/awesome-ai-creative-production) · 30 entries — agentic video pipelines, code-driven film craft, generative video/audio models & creative runtimes |
 
 ### The rest of the AI stack
 
