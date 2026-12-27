@@ -108,6 +108,10 @@ PDF：[中文](https://serennity007.github.io/Serennity007-portfolio/assets/resu
   <img src="assets/stats-dark.svg" alt="Serennity007 的 GitHub 数据卡：关注者、Star、Fork、公开仓库与主要语言，每日自动刷新" width="100%" />
 </picture>
 
+<!-- stats-line:start -->
+**实时数据：** 46 位关注者 · 88 Star · 47 Fork · 357 个原创非 fork 公开仓库 · 主要语言：Python 42、JavaScript 18、HTML 6、TypeScript 3、Lean 1。
+<!-- stats-line:end -->
+
 <details>
 <summary><strong>GitHub 活跃记录</strong> —— 吃掉我提交格子的贪吃蛇</summary>
 

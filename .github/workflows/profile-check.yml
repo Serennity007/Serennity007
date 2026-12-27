@@ -1,0 +1,29 @@
+name: Profile check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Verify generated project cards are current
+        run: |
+          node scripts/build_project_cards.mjs
+          git diff --exit-code -- assets/card-*.svg
+
+      - name: Check READMEs, images, sync markers and stats mirrors
+        run: node scripts/check_profile.mjs

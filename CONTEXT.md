@@ -14,7 +14,7 @@
 - 极客风：深色终端卡片 + 青色 `#22d3ee` / 紫色 `#a78bfa` / 琥珀色 `#fbbf24` 强调，与作品集深色终端、青色强调保持一致。
 - 首屏：`.github/terminal.svg`（1200×360，终端窗口风格，左侧姓名/角色/研究方向/在维护项目，右侧 `SELECTED SIGNALS` 四项：KSEM、华为 ICT、国家奖学金、NUS 交流；全部文字静态可见，仅光标与状态点做轻量动画）。首屏不放院校名称（延续用户此前移除北京理工大学等院校信息的要求）；本科教育经历只保留在 README 的 Education 行，沿用既有“贵州大学人工智能本科、排名 1/69、GPA 4.14/5”口径，不恢复北京理工大学硕士信息。
 - 项目卡片：`assets/card-*.svg`（600×240，八张），由 `node scripts/build_project_cards.mjs` 生成；改文案或加项目时改该脚本并重新运行。卡片统一深色，在 GitHub 明暗主题下都可读，每张图整体链接到对应仓库。
-- 数据卡：`assets/stats-dark.svg` / `assets/stats-light.svg`，由 `node scripts/refresh_profile_stats.mjs` 从公开 GitHub API 生成；GitHub Actions `profile-refresh.yml` 每日自动刷新并在数字变化时提交。统计口径：仅本人原创、非 fork 的公开仓库；`FOLLOWERS` 取用户数据，`STARS` / `FORKS` 为原创仓库求和，`PUBLIC REPOS` 为原创非 fork 仓库数，`TOP LANGUAGES` 按拥有该语言的原创仓库数量排序取前五。
+- 数据卡：`assets/stats-dark.svg` / `assets/stats-light.svg`，由 `node scripts/refresh_profile_stats.mjs` 从公开 GitHub API 生成；GitHub Actions `profile-refresh.yml` 每日自动刷新并在数字变化时提交。统计口径：仅本人原创、非 fork 的公开仓库；`FOLLOWERS` 取用户数据，`STARS` / `FORKS` 为原创仓库求和，`PUBLIC REPOS` 为原创非 fork 仓库数，`TOP LANGUAGES` 按拥有该语言的原创仓库数量排序取前五。每个 README 的数据卡下方都有一对 `<!-- stats-line:start -->` / `<!-- stats-line:end -->` 标记，脚本会同步写入可读的纯文字版数据（英文 `Live signal:`、中文 `实时数据：`），供手机端与读屏使用；不要手改标记内的数字，保持每份 README 恰好一对有序标记。
 - Now 区块配图：`assets/murmurbay-now.jpg`（1240×620 宽幅），取自 https://serennity007.github.io/murmurbay/ 的 seed 42 推演面板。Now 区块采用单列（全宽配图在上、标题与正文在下），不要改回左右两栏 `<table>`：GitHub 手机端会把右栏挤成约 100px 宽的长条。八张项目卡片保留双列网格作桌面端主视觉，并在卡片下方提供 `Prefer text? / 更喜欢纯文字？` 纯文字链接行，保证手机端与读屏可直达每个仓库。
 - 已删除旧的 `.banner.svg` 与 `.github/footer.svg`（含过期数字或未被引用）；不要再加回固定业绩数字的旧图。
 - 贡献贪吃蛇继续由 `snake.yml` 生成到 `output` 分支，在 README 末尾的折叠块中展示。
@@ -25,6 +25,7 @@
 - 两份 README 必须各保留恰好一对有序标记；当前放在末尾折叠块 `Maintenance shortlist` / `维护短名单` 内，目录仍由该脚本维护。外部同步前先拉取本仓库最新 main，避免覆盖手工排版。
 - 同步后检查：折叠块内仍是脚本生成的 Markdown 表格，`details` 外壳和 `summary` 不被替换。
 - 本仓库同时有其他定期更新（例如 AI 合集清单的新增条目）会直接提交到 main。每次动手前先 `git pull --rebase origin main`，只改自己负责的区块，推送前复查 diff；不要用旧副本强推覆盖新合集。
+- 自检：`node scripts/check_profile.mjs` 检查本地图片、八张卡片、`featured-projects` 与 `stats-line` 标记、短名单行数/顺序、数据卡与纯文字数据一致、手机端 Now 区块不退回双栏、已移除的院校信息与旧“60+”数字不再出现。`.github/workflows/profile-check.yml` 在 push / PR 时运行该脚本，并重新生成一次卡片后 `git diff --exit-code` 验证生成脚本与已提交资产一致。提交前先本地跑一遍；`profile-refresh.yml` 的自动提交只改统计资产与两个 README 的 `stats-line` 区块。
 
 ## 已核对事实（2026-12-26）
 

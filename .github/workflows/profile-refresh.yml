@@ -25,14 +25,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_LOGIN: Serennity007
 
-      - name: Commit updated cards when numbers changed
+      - name: Commit updated cards and text stats when numbers changed
         run: |
-          if git diff --quiet -- assets/stats-dark.svg assets/stats-light.svg; then
+          if git diff --quiet -- assets/stats-dark.svg assets/stats-light.svg README.md README.zh.md; then
             echo "Stats already current."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats-dark.svg assets/stats-light.svg
+          git add assets/stats-dark.svg assets/stats-light.svg README.md README.zh.md
           git commit -m "chore: refresh GitHub profile stats"
           git push

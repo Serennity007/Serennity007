@@ -14,7 +14,7 @@
  * totals. The repository total is labelled as public repos, not products:
  * many entries are curated lists, snapshots and small experiments.
  */
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -23,6 +23,8 @@ const OUT = path.join(ROOT, 'assets');
 const LOGIN = process.env.PROFILE_LOGIN || 'Serennity007';
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
 const API = 'https://api.github.com';
+const STATS_START = '<!-- stats-line:start -->';
+const STATS_END = '<!-- stats-line:end -->';
 
 const HEADERS = {
   Accept: 'application/vnd.github+json',
@@ -142,6 +144,37 @@ function renderStats(stats, themeName) {
 `;
 }
 
+function statsLine(stats, lang) {
+  const langs = lang === 'zh'
+    ? stats.topLanguages.map((item) => `${item.name} ${item.count}`).join('、')
+    : stats.topLanguages.map((item) => `${item.name} ${item.count}`).join(', ');
+  if (lang === 'zh') {
+    return `**实时数据：** ${stats.followers} 位关注者 · ${stats.stars} Star · ${stats.forks} Fork · ${stats.originalRepos} 个原创非 fork 公开仓库 · 主要语言：${langs}。`;
+  }
+  return `**Live signal:** ${stats.followers} followers · ${stats.stars} stars · ${stats.forks} forks · ${stats.originalRepos} original non-fork public repos · top languages: ${langs}.`;
+}
+
+function updateReadmeStats(stats) {
+  const changed = [];
+  for (const [file, lang] of [['README.md', 'en'], ['README.zh.md', 'zh']]) {
+    const full = path.join(ROOT, file);
+    const text = readFileSync(full, 'utf8');
+    const startCount = text.split(STATS_START).length - 1;
+    const endCount = text.split(STATS_END).length - 1;
+    if (startCount !== 1 || endCount !== 1 || text.indexOf(STATS_END) < text.indexOf(STATS_START)) {
+      throw new Error(`${file}: expected exactly one ordered pair of ${STATS_START} / ${STATS_END}`);
+    }
+    const a = text.indexOf(STATS_START) + STATS_START.length;
+    const b = text.indexOf(STATS_END);
+    const next = `${text.slice(0, a)}\n${statsLine(stats, lang)}\n${text.slice(b)}`;
+    if (next !== text) {
+      writeFileSync(full, next, 'utf8');
+      changed.push(file);
+    }
+  }
+  return changed;
+}
+
 const stats = await collectStats();
 if (!stats.topLanguages.length) throw new Error('No languages found; refusing to write empty stats');
 mkdirSync(OUT, { recursive: true });
@@ -150,4 +183,6 @@ for (const themeName of Object.keys(THEMES)) {
   writeFileSync(file, renderStats(stats, themeName), 'utf8');
   console.log(`wrote ${path.relative(ROOT, file)}`);
 }
+const changedReadmes = updateReadmeStats(stats);
+console.log(changedReadmes.length ? `updated text stats: ${changedReadmes.join(', ')}` : 'README text stats already current');
 console.log(JSON.stringify(stats, null, 2));
