@@ -1,10 +1,10 @@
 [English](README.md) | [中文](README.zh.md)
 
-<img src=".github/terminal-zh.svg" width="100%" alt="终端风格名片：梁正涛 / Serennity007，AI 研究者与开源开发者。KSEM（CCF-C）会议论文已中稿；华为 ICT 大赛国家一等奖；国家奖学金；新加坡国立大学交流。" />
+<img src=".github/terminal-zh.svg" width="100%" alt="终端风格名片：梁正涛 / Serennity007，帝都 985 在读 AI PhD、开源开发者。KSEM（CCF-C）会议论文已中稿；华为 ICT 大赛国家一等奖；国家奖学金；新加坡国立大学交流。" />
 
 # 梁正涛 · `Serennity007`
 
-AI 研究者与开源开发者。关注智能体协作、智能体安全与多模态大模型安全，也把研究问题做成别人能直接跑起来的工具。
+帝都 985 在读 AI PhD、开源开发者。关注智能体协作、智能体安全与多模态大模型安全，也把研究问题做成别人能直接跑起来的工具。
 
 [作品集](https://serennity007.github.io/Serennity007-portfolio/) · [中文简历](https://serennity007.github.io/Serennity007-portfolio/resume.html) · [Résumé (EN)](https://serennity007.github.io/Serennity007-portfolio/resume-en.html) · [项目导航](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md) · [Email](mailto:1392452425a@gmail.com)
 
@@ -28,7 +28,7 @@ PDF：[中文](https://serennity007.github.io/Serennity007-portfolio/assets/resu
 
 - **论文** — KSEM（CCF-C）会议论文已中稿（[CCF 会议分类](https://www.ccf.org.cn/c/2017-04-25/592085.shtml)）。
 - **研究方向** — 智能体协作、智能体安全、多模态大模型安全。
-- **教育背景** — 贵州大学人工智能本科；专业排名 **1/69**，GPA **4.14/5**。
+- **教育背景** — 帝都 985 高校 AI 方向在读博士；本科毕业于贵州大学人工智能专业，专业排名 **1/69**，GPA **4.14/5**。
 - **荣誉与交流** — 国家奖学金；华为 ICT 大赛 **国家一等奖**；新加坡国立大学交流；雅思 6.5。
 
 ## 八个可以直接上手的项目

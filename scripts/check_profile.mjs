@@ -74,7 +74,7 @@ for (const [name, text] of [['README.md', en], ['README.zh.md', zh]]) {
   check(!/\bTODO\b|FIXME|undefined|NaN/.test(text), `${name}: contains TODO/FIXME/undefined/NaN`);
   check(!/60\+\s*(?:open-source|开源项目|open source)/i.test(text), `${name}: stale "60+" project claim`);
   check(!/35 Projects|285\+ Prompts|324\/340/.test(text), `${name}: stale banner metrics`);
-  check(!/Beijing Institute of Technology|北京理工大学/.test(text), `${name}: previously removed graduate-school detail returned`);
+  check(!/Beijing Institute of Technology|北京理工大学|Tsinghua University|Peking University|清华大学|北京大学/.test(text), `${name}: a specific university name is not allowed for the current AI PhD identity`);
   check(/\]\(README\.md\)|\]\(README\.zh\.md\)/.test(text), `${name}: missing language switcher`);
 
   // Local image and srcset references must exist.
@@ -115,6 +115,8 @@ for (const [name, text] of [['README.md', en], ['README.zh.md', zh]]) {
 
 const enBlock = block(en, '<!-- featured-projects:start -->', '<!-- featured-projects:end -->');
 const zhBlock = block(zh, '<!-- featured-projects:start -->', '<!-- featured-projects:end -->');
+check(en.includes('AI PhD student at a 985 university in Beijing'), 'README.md: missing current identity "AI PhD student at a 985 university in Beijing"');
+check(zh.includes('帝都 985 在读 AI PhD'), 'README.zh.md: missing current identity "帝都 985 在读 AI PhD"');
 check(Boolean(enBlock), 'README.md: featured-projects block not found');
 check(Boolean(zhBlock), 'README.zh.md: featured-projects block not found');
 const syncedProjects = (text) => [...(text || '').matchAll(/^\| \[([a-z0-9-]+)\]\(https:\/\/github\.com\/Serennity007\//gm)].map((m) => m[1]);
@@ -140,11 +142,13 @@ for (const slug of CARD_SLUGS) {
 // Hero must stay present, accessible, and free of the removed graduate-school detail.
 check(terminal.includes('role="img"') && terminal.includes('aria-labelledby="heroTitle heroDesc"'), 'terminal.svg: missing image role/label');
 check(terminal.includes('Zhengtao') || terminal.includes('ZHENGTAO'), 'terminal.svg: missing name');
-check(!/Beijing Institute of Technology|北京理工大学|GUZHOU UNIVERSITY/.test(terminal), 'terminal.svg: removed university / typo returned');
+check(!/Beijing Institute of Technology|北京理工大学|Tsinghua University|Peking University|GUZHOU UNIVERSITY/.test(terminal), 'terminal.svg: removed university / typo returned');
+check(terminal.includes('AI PhD Student') && terminal.includes('Beijing 985'), 'terminal.svg: missing current AI PhD identity');
 check(terminal.includes('National Scholarship') && terminal.includes('murmurbay v0.2.0'), 'terminal.svg: selected-signal content changed unexpectedly');
 check(terminalZh.includes('role="img"') && terminalZh.includes('aria-labelledby="heroTitle heroDesc"'), 'terminal-zh.svg: missing image role/label');
-check(terminalZh.includes('梁正涛') && terminalZh.includes('国家奖学金') && terminalZh.includes('murmurbay v0.2.0'), 'terminal-zh.svg: missing localized identity/signals');
-check(!/Beijing Institute of Technology|北京理工大学|GUZHOU UNIVERSITY|undefined|NaN/.test(terminalZh), 'terminal-zh.svg: removed detail or placeholder returned');
+check(terminalZh.includes('梁正涛') && terminalZh.includes('帝都 985 在读 AI PhD'), 'terminal-zh.svg: missing localized name / current AI PhD identity');
+check(terminalZh.includes('国家奖学金') && terminalZh.includes('murmurbay v0.2.0'), 'terminal-zh.svg: missing localized signals');
+check(!/Beijing Institute of Technology|北京理工大学|Tsinghua University|Peking University|清华大学|北京大学|GUZHOU UNIVERSITY|undefined|NaN/.test(terminalZh), 'terminal-zh.svg: removed detail or placeholder returned');
 
 // Stats SVG + text mirror must agree for all four counters.
 const num = (text) => Number(String(text).replace(/,/g, ''));

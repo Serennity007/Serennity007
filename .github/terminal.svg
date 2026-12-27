@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="heroTitle heroDesc">
-  <title id="heroTitle">Zhengtao Liang / Serennity007 — AI researcher and open-source builder</title>
-  <desc id="heroDesc">Terminal-style profile card. Zhengtao Liang, AI researcher and open-source builder, working on agent collaboration, agent safety and multimodal LLM safety. KSEM (CCF-C): one paper accepted. Huawei ICT Competition: National First Prize. National Scholarship. NUS exchange, IELTS 6.5. Currently building in public; latest ship MurmurBay v0.2.0.</desc>
+  <title id="heroTitle">Zhengtao Liang / Serennity007 — AI PhD student at a 985 university in Beijing and open-source builder</title>
+  <desc id="heroDesc">Terminal-style profile card. Zhengtao Liang, AI PhD student at a 985 university in Beijing and open-source builder, working on agent collaboration, agent safety and multimodal LLM safety. KSEM (CCF-C): one paper accepted. Huawei ICT Competition: National First Prize. National Scholarship. NUS exchange, IELTS 6.5. Currently building in public; latest ship MurmurBay v0.2.0.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0e1d2e"/>
@@ -45,7 +45,7 @@
     <!-- left: whoami + focus -->
     <text x="40" y="80" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="13.5"><tspan fill="#22d3ee">$</tspan><tspan fill="#e2e8f0"> whoami</tspan></text>
     <text x="39" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-.8" fill="#f8fafc">ZHENGTAO LIANG<tspan dx="14" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#22d3ee">/ Serennity007</tspan></text>
-    <text x="41" y="167" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="19" font-weight="700" letter-spacing=".1"><tspan fill="#22d3ee">AI Researcher</tspan><tspan fill="#64748b">  ·  </tspan><tspan fill="#e2e8f0">Open-Source Builder</tspan></text>
+    <text x="41" y="167" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="19" font-weight="700" letter-spacing=".1"><tspan fill="#22d3ee">AI PhD Student</tspan><tspan fill="#67e8f9" font-size="16.5"> @ Beijing 985</tspan><tspan fill="#64748b">  ·  </tspan><tspan fill="#e2e8f0">Open-Source Builder</tspan></text>
     <text x="41" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" letter-spacing=".15" fill="#93a9c0">Agent collaboration  ·  Agent safety  ·  Multimodal LLM safety</text>
 
     <line x1="40" y1="214" x2="752" y2="214" stroke="#dbeafe" stroke-opacity=".09"/>

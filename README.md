@@ -1,10 +1,10 @@
 [English](README.md) | [中文](README.zh.md)
 
-<img src=".github/terminal.svg" width="100%" alt="Terminal card: Zhengtao Liang / Serennity007 — AI researcher and open-source builder. KSEM (CCF-C) paper accepted; Huawei ICT National First Prize; National Scholarship; NUS exchange." />
+<img src=".github/terminal.svg" width="100%" alt="Terminal card: Zhengtao Liang / Serennity007 — AI PhD student at a 985 university in Beijing and open-source builder. KSEM (CCF-C) paper accepted; Huawei ICT National First Prize; National Scholarship; NUS exchange." />
 
 # Zhengtao Liang · `Serennity007`
 
-AI researcher and open-source builder. I work on agent collaboration, agent safety, and multimodal LLM safety — and turn research questions into tools people can run.
+AI PhD student at a 985 university in Beijing and open-source builder. I work on agent collaboration, agent safety, and multimodal LLM safety — and turn research questions into tools people can run.
 
 [Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [Résumé (EN)](https://serennity007.github.io/Serennity007-portfolio/resume-en.html) · [简历 (中文)](https://serennity007.github.io/Serennity007-portfolio/resume.html) · [Project navigator](https://github.com/Serennity007/repo-catalog) · [Email](mailto:1392452425a@gmail.com)
 
@@ -28,7 +28,7 @@ An open-source multi-agent social simulator: 12 residents, 4 curated scenario pa
 
 - **Publication** — paper accepted at KSEM (CCF-C) ([CCF classification](https://www.ccf.org.cn/c/2017-04-25/592085.shtml)).
 - **Research** — agent collaboration, agent safety, and multimodal LLM safety.
-- **Education** — B.S. in AI, Guizhou University; rank **1/69**, GPA **4.14/5**.
+- **Education** — AI PhD student at a 985 university in Beijing; B.S. in AI, Guizhou University — rank **1/69**, GPA **4.14/5**.
 - **Honors & exchange** — National Scholarship; Huawei ICT Competition **National First Prize**; NUS exchange; IELTS 6.5.
 
 ## Eight builds to start with
