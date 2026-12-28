@@ -1,10 +1,10 @@
 [English](README.md) | [中文](README.zh.md)
 
-<img src=".github/terminal-zh.svg" width="100%" alt="终端风格名片：梁正涛 / Serennity007，帝都 985 在读 AI PhD、开源开发者。KSEM（CCF-C）会议论文已中稿；华为 ICT 大赛国家一等奖；国家奖学金；新加坡国立大学交流。" />
+<img src=".github/terminal-zh.svg" width="100%" alt="终端风格名片：梁正涛 / Serennity007——智能体协作、安全与开源工具。KSEM（CCF-C）会议论文已中稿；华为 ICT 大赛国家一等奖；国家奖学金；新加坡国立大学交流。" />
 
 # 梁正涛 · `Serennity007`
 
-帝都 985 在读 AI PhD、开源开发者。关注智能体协作、智能体安全与多模态大模型安全，也把研究问题做成别人能直接跑起来的工具。
+关注智能体协作、智能体安全与多模态大模型安全，把研究问题做成别人能直接跑起来的工具。
 
 [作品集](https://serennity007.github.io/Serennity007-portfolio/) · [中文简历](https://serennity007.github.io/Serennity007-portfolio/resume.html) · [Résumé (EN)](https://serennity007.github.io/Serennity007-portfolio/resume-en.html) · [项目导航](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md) · [Email](mailto:1392452425a@gmail.com)
 
@@ -28,7 +28,6 @@ PDF：[中文](https://serennity007.github.io/Serennity007-portfolio/assets/resu
 
 - **论文** — KSEM（CCF-C）会议论文已中稿（[CCF 会议分类](https://www.ccf.org.cn/c/2017-04-25/592085.shtml)）。
 - **研究方向** — 智能体协作、智能体安全、多模态大模型安全。
-- **教育背景** — 帝都 985 高校 AI 方向在读博士；本科毕业于贵州大学人工智能专业，专业排名 **1/69**，GPA **4.14/5**。
 - **荣誉与交流** — 国家奖学金；华为 ICT 大赛 **国家一等奖**；新加坡国立大学交流；雅思 6.5。
 
 ## 八个可以直接上手的项目
@@ -60,14 +59,14 @@ PDF：[中文](https://serennity007.github.io/Serennity007-portfolio/assets/resu
 
 ## AI 合集
 
-**13 个新的双语清单 · 400 条** —— 由 2026 年增长最快的 Agent 与创作主题领衔，全部链接逐项检查，原创实现与参考来源分开标注。
+**13 个新的双语清单 · 401 条** —— 由 2026 年增长最快的 Agent 与创作主题领衔，全部链接逐项检查，原创实现与参考来源分开标注。
 
 ### 当下最热：Skills、Harness、上下文与创作生产
 
 | Agent Skills | Harness 与上下文 |
 | --- | --- |
 | [**Agent Skill Packs**](https://github.com/Serennity007/awesome-agent-skill-packs) · 28 条 —— 官方 SKILL.md 目录，以及工程、设计、科研与安全技能 | [**Agent Harness**](https://github.com/Serennity007/awesome-agent-harnesses) · 32 条 —— DeepSeek Harness 生态、编码 TUI、集群、远程控制与护栏 |
-| [**上下文工程**](https://github.com/Serennity007/awesome-context-engineering) · 25 条 —— token 压缩、持久上下文、代码库图谱与规格驱动工作流 | |
+| [**上下文工程**](https://github.com/Serennity007/awesome-context-engineering) · 26 条 —— token 压缩、持久上下文、代码库图谱与规格驱动工作流 | |
 | [**生成式 UI**](https://github.com/Serennity007/awesome-generative-ui) · 25 条 —— Agent 前端、生成式 UI 协议、设计工程组件与 AI 设计工作台 | [**AI 创作生产**](https://github.com/Serennity007/awesome-ai-creative-production) · 30 条 —— Agent 视频流水线、代码驱动影视工艺、生成式视频/音频模型与创作运行时 |
 
 ### AI 技术栈的其余层

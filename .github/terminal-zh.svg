@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="heroTitle heroDesc">
-  <title id="heroTitle">梁正涛 / Serennity007 — 帝都 985 在读 AI PhD、开源开发者</title>
-  <desc id="heroDesc">终端风格中文名片。梁正涛，帝都 985 在读 AI PhD、开源开发者，关注智能体协作、智能体安全与多模态大模型安全。KSEM（CCF-C）：1 篇论文已中稿。华为 ICT 大赛国家一等奖。国家奖学金。新加坡国立大学交流，雅思 6.5。持续构建中，最新作品 MurmurBay v0.2.0。</desc>
+  <title id="heroTitle">梁正涛 / Serennity007 — 智能体协作、安全与开源工具</title>
+  <desc id="heroDesc">终端风格中文名片。梁正涛，关注智能体协作、智能体安全与多模态大模型安全，把研究问题做成别人能直接跑起来的工具。开源工具、可复现示例、先看证据。KSEM（CCF-C）：1 篇论文已中稿。华为 ICT 大赛国家一等奖。国家奖学金。新加坡国立大学交流，雅思 6.5。持续构建中，最新作品 MurmurBay v0.2.0。</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0e1d2e"/>
@@ -45,8 +45,8 @@
     <!-- left: whoami + focus -->
     <text x="40" y="80" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="13.5"><tspan fill="#22d3ee">$</tspan><tspan fill="#e2e8f0"> whoami</tspan></text>
     <text x="38" y="140" font-family="'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="56" font-weight="900" letter-spacing="-1.5" fill="#f8fafc">梁正涛<tspan dx="18" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="18" font-weight="500" letter-spacing="0" fill="#22d3ee">/ Serennity007</tspan></text>
-    <text x="41" y="174" font-family="'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19.5" font-weight="700" letter-spacing=".25"><tspan fill="#22d3ee">帝都 985 在读 AI PhD</tspan><tspan fill="#64748b">  ·  </tspan><tspan fill="#e2e8f0">开源开发者</tspan></text>
-    <text x="41" y="200" font-family="'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" letter-spacing=".25" fill="#93a9c0">智能体协作  ·  智能体安全  ·  多模态大模型安全</text>
+    <text x="41" y="174" font-family="'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" letter-spacing=".25"><tspan fill="#22d3ee">智能体协作</tspan><tspan fill="#64748b">  ·  </tspan><tspan fill="#e2e8f0">智能体安全</tspan><tspan fill="#64748b">  ·  </tspan><tspan fill="#e2e8f0">多模态大模型安全</tspan></text>
+    <text x="41" y="200" font-family="'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" letter-spacing=".25" fill="#93a9c0">开源工具  ·  可复现示例  ·  先看证据。</text>
 
     <line x1="40" y1="218" x2="752" y2="218" stroke="#dbeafe" stroke-opacity=".09"/>
 
