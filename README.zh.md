@@ -1,23 +1,22 @@
 [English](README.md) | [中文](README.zh.md)
 
-<img src=".github/terminal-zh.svg" width="100%" alt="终端风格名片：梁正涛 / Serennity007——智能体协作、安全与开源工具。华为 ICT 大赛国家一等奖、国家奖学金、新加坡国立大学交流。" />
+<img src=".github/terminal-zh.svg" width="100%" alt="梁正涛 / Serennity007 的三个实验，涵盖排名变化、智能体费用和传言传播。华为 ICT 大赛国家一等奖、国家奖学金、新加坡国立大学交流。" />
 
 # 梁正涛 · `Serennity007`
 
-关注智能体协作、智能体安全与多模态大模型安全。下面的工具可以用样例数据直接体验。
+我关注智能体协作、智能体安全与多模态大模型安全。
+
+## 三个免安装实验
+
+- **[排名实验](https://serennity007.github.io/Serennity007-portfolio/rank-lab.html?lang=zh#3)** — 原始分没变，为什么第一名换了？加两行数据，看看百分位排名如何变化。
+- **[Agent Trace](https://serennity007.github.io/Serennity007-portfolio/agent-trace.html)** — 输出只占 Token 用量的 6.6%，为什么占了 40.8% 的估算费用？对比[六个合成会话](https://github.com/Serennity007/agent-trace/tree/main/examples/report-demo)，[核对费率](https://github.com/Serennity007/agent-trace/blob/main/src/pricing.js)。
+- **[MurmurBay · 呢喃湾](https://serennity007.github.io/murmurbay/)** — 传言在 12 位居民之间流传。固定随机种子，只改一个事件，看看谁会改变判断。
+
+关注 **@Serennity007**，看更多排名和智能体实验，也可以用我分享的代码和样例数据在本地复算。
 
 [作品集](https://serennity007.github.io/Serennity007-portfolio/) · [中文简历](https://serennity007.github.io/Serennity007-portfolio/resume.html) · [Résumé (EN)](https://serennity007.github.io/Serennity007-portfolio/resume-en.html) · [项目导航](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md) · [Email](mailto:1392452425a@gmail.com)
 
 PDF：[中文](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-ZH.pdf) · [English](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-EN.pdf)
-
-## 在浏览器里试一试
-
-- **[MurmurBay · 呢喃湾](https://serennity007.github.io/murmurbay/)** — 看一条传言在 12 位居民之间传播。谁会相信？
-- **[Agent Trace](https://serennity007.github.io/Serennity007-portfolio/agent-trace.html)** — 打开 OpenCode 合成会话。3 次工具调用中有几次失败？无需提供个人日志。
-
-**为什么 6.6% 的 Token 占了 40.8% 的费用？** 在[这六个合成会话](https://github.com/Serennity007/agent-trace/tree/main/examples/report-demo)中，输出的单价高于缓存读取。你可以[核对费率](https://github.com/Serennity007/agent-trace/blob/main/src/pricing.js)，也可以换一个智能体看结果如何变化。
-
-关注 **@Serennity007**，看后续的智能体实验、样例数据和可以在本地运行的工具。
 
 ## 现在
 
