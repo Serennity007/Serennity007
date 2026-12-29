@@ -1,14 +1,23 @@
 [English](README.md) | [中文](README.zh.md)
 
-<img src=".github/terminal-zh.svg" width="100%" alt="终端风格名片：梁正涛 / Serennity007——智能体协作、安全与开源工具。KSEM（CCF-C）会议论文已中稿；华为 ICT 大赛国家一等奖；国家奖学金；新加坡国立大学交流。" />
+<img src=".github/terminal-zh.svg" width="100%" alt="终端风格名片：梁正涛 / Serennity007——智能体协作、安全与开源工具。华为 ICT 大赛国家一等奖、国家奖学金、新加坡国立大学交流。" />
 
 # 梁正涛 · `Serennity007`
 
-关注智能体协作、智能体安全与多模态大模型安全，把研究问题做成别人能直接跑起来的工具。
+关注智能体协作、智能体安全与多模态大模型安全。下面的工具可以用样例数据直接体验。
 
 [作品集](https://serennity007.github.io/Serennity007-portfolio/) · [中文简历](https://serennity007.github.io/Serennity007-portfolio/resume.html) · [Résumé (EN)](https://serennity007.github.io/Serennity007-portfolio/resume-en.html) · [项目导航](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md) · [Email](mailto:1392452425a@gmail.com)
 
 PDF：[中文](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-ZH.pdf) · [English](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-EN.pdf)
+
+## 在浏览器里试一试
+
+- **[MurmurBay · 呢喃湾](https://serennity007.github.io/murmurbay/)** — 看一条传言在 12 位居民之间传播。谁会相信？
+- **[Agent Trace](https://serennity007.github.io/Serennity007-portfolio/agent-trace.html)** — 打开 OpenCode 合成会话。3 次工具调用中有几次失败？无需提供个人日志。
+
+**为什么 6.6% 的 Token 占了 40.8% 的费用？** 在[这六个合成会话](https://github.com/Serennity007/agent-trace/tree/main/examples/report-demo)中，输出的单价高于缓存读取。你可以[核对费率](https://github.com/Serennity007/agent-trace/blob/main/src/pricing.js)，也可以换一个智能体看结果如何变化。
+
+关注 **@Serennity007**，看后续的智能体实验、样例数据和可以在本地运行的工具。
 
 ## 现在
 
@@ -16,23 +25,19 @@ PDF：[中文](https://serennity007.github.io/Serennity007-portfolio/assets/resu
 
 ### MurmurBay · 呢喃湾
 
-**丢一句话进湾里，看它被传成什么。**
-
-开源多智能体舆论沙盘：12 位居民、4 套精选场景、24 个邻近种子的**平行湾宇宙**与反事实石头。零运行时依赖，同种子可复现，可一键带走田野报告；可选 LLM 配音只改台词，不改判词。
+在这个开源多智能体沙盘里，从 4 套预设场景中挑一套。先用同一个随机种子重放，再用「平行湾」比较 24 个种子的结果。你可以导出报告，也可以让大模型为居民写台词，台词不会改变判词。
 
 `JavaScript` · `零运行时依赖` · `35 项测试` · `v0.2.0`
 
 **[▶ 进入线上湾里](https://serennity007.github.io/murmurbay/)** · [源码](https://github.com/Serennity007/murmurbay) · [v0.2.0 发布说明](https://github.com/Serennity007/murmurbay/releases/tag/v0.2.0)
 
-## 科研与背景
+## 荣誉与交流
 
-- **论文** — KSEM（CCF-C）会议论文已中稿（[CCF 会议分类](https://www.ccf.org.cn/c/2017-04-25/592085.shtml)）。
-- **研究方向** — 智能体协作、智能体安全、多模态大模型安全。
-- **荣誉与交流** — 国家奖学金；华为 ICT 大赛 **国家一等奖**；新加坡国立大学交流；雅思 6.5。
+国家奖学金 · 华为 ICT 大赛 **国家一等奖** · 新加坡国立大学交流 · 雅思 6.5
 
 ## 八个可以直接上手的项目
 
-人工选出的工具、研究工作流与应用项目。点卡片直达公开源码；首次运行指南在[项目导航](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md)里。
+点击卡片查看源码，[项目导航](https://github.com/Serennity007/repo-catalog/blob/main/README.zh-CN.md)里有首次运行指南。
 
 <table>
 <tr>
@@ -59,26 +64,25 @@ PDF：[中文](https://serennity007.github.io/Serennity007-portfolio/assets/resu
 
 ## AI 合集
 
-**13 个新的双语清单 · 401 条** —— 由 2026 年增长最快的 Agent 与创作主题领衔，全部链接逐项检查，原创实现与参考来源分开标注。
+**13 个双语合集，共 401 条**
 
-### 当下最热：Skills、Harness、上下文与创作生产
-
-| Agent Skills | Harness 与上下文 |
+| 合集 · 条数 | 可以用来做什么 |
 | --- | --- |
-| [**Agent Skill Packs**](https://github.com/Serennity007/awesome-agent-skill-packs) · 28 条 —— 官方 SKILL.md 目录，以及工程、设计、科研与安全技能 | [**Agent Harness**](https://github.com/Serennity007/awesome-agent-harnesses) · 32 条 —— DeepSeek Harness 生态、编码 TUI、集群、远程控制与护栏 |
-| [**上下文工程**](https://github.com/Serennity007/awesome-context-engineering) · 26 条 —— token 压缩、持久上下文、代码库图谱与规格驱动工作流 | |
-| [**生成式 UI**](https://github.com/Serennity007/awesome-generative-ui) · 25 条 —— Agent 前端、生成式 UI 协议、设计工程组件与 AI 设计工作台 | [**AI 创作生产**](https://github.com/Serennity007/awesome-ai-creative-production) · 30 条 —— Agent 视频流水线、代码驱动影视工艺、生成式视频/音频模型与创作运行时 |
+| [Agent Skills](https://github.com/Serennity007/awesome-agent-skill-packs) · 28 | 查找编程或科研任务所需的技能。 |
+| [Agent Harness](https://github.com/Serennity007/awesome-agent-harnesses) · 32 | 比较运行和监督编程智能体的方式。 |
+| [上下文工程](https://github.com/Serennity007/awesome-context-engineering) · 26 | 在 token 预算内保留关键信息。 |
+| [生成式 UI](https://github.com/Serennity007/awesome-generative-ui) · 25 | 把智能体回复做成交互界面。 |
+| [AI 创作生产](https://github.com/Serennity007/awesome-ai-creative-production) · 30 | 搭建视频或音频创作流程。 |
+| [Agent 记忆](https://github.com/Serennity007/awesome-agent-memory) · 33 | 比较智能体存储和提取记忆的方法。 |
+| [Agent 评测](https://github.com/Serennity007/awesome-agent-evals) · 41 | 为智能体任务选择评测基准。 |
+| [Agent 协议](https://github.com/Serennity007/awesome-agent-protocols) · 25 | 比较 MCP、A2A 等协议。 |
+| [本地 AI](https://github.com/Serennity007/awesome-local-ai) · 39 | 为本地设备选择推理工具。 |
+| [LLM 推理](https://github.com/Serennity007/awesome-llm-reasoning) · 32 | 了解模型如何利用额外的推理时间。 |
+| [AI 科学家](https://github.com/Serennity007/awesome-ai-scientists) · 30 | 比较自动化科研系统。 |
+| [合成数据](https://github.com/Serennity007/awesome-synthetic-data) · 31 | 生成并检查训练样本。 |
+| [时间序列基础模型](https://github.com/Serennity007/awesome-time-series-foundation-models) · 29 | 比较预测模型与评测基准。 |
 
-### AI 技术栈的其余层
-
-| 智能体与安全 | 模型、数据与基础设施 |
-| --- | --- |
-| [**Agent 记忆**](https://github.com/Serennity007/awesome-agent-memory) · 33 条 —— 记忆层、时序图谱、基准与论文 | [**本地 AI**](https://github.com/Serennity007/awesome-local-ai) · 39 条 —— 运行时、桌面应用、端侧推理 |
-| [**Agent 评测**](https://github.com/Serennity007/awesome-agent-evals) · 41 条 —— 基准、评测框架与可观测性 | [**LLM 推理**](https://github.com/Serennity007/awesome-llm-reasoning) · 32 条 —— 推理模型、RLVR、推理时计算 |
-| [**Agent 协议**](https://github.com/Serennity007/awesome-agent-protocols) · 25 条 —— MCP、A2A、ACP、AG-UI 与 AP2 | [**AI 科学家**](https://github.com/Serennity007/awesome-ai-scientists) · 30 条 —— 自主研究、深度研究与科学基准 |
-| [**合成数据**](https://github.com/Serennity007/awesome-synthetic-data) · 31 条 —— 生成、筛选、标注与评估 | [**时间序列基础模型**](https://github.com/Serennity007/awesome-time-series-foundation-models) · 29 条 —— 模型、库与基准 |
-
-**更多合集**
+### 面试、计算机基础与安全
 
 | 智能体与求职 | 计算机基础与安全 |
 | --- | --- |

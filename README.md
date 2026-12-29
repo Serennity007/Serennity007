@@ -1,14 +1,23 @@
 [English](README.md) | [中文](README.zh.md)
 
-<img src=".github/terminal.svg" width="100%" alt="Terminal card for Zhengtao Liang / Serennity007 — agent collaboration, safety and open tools. KSEM (CCF-C) paper accepted; Huawei ICT National First Prize; National Scholarship; NUS exchange." />
+<img src=".github/terminal.svg" width="100%" alt="Terminal card for Zhengtao Liang / Serennity007 — agent collaboration, safety and open tools. Huawei ICT National First Prize, National Scholarship and NUS exchange." />
 
 # Zhengtao Liang · `Serennity007`
 
-I work on agent collaboration, agent safety, and multimodal LLM safety — and turn research questions into tools people can run.
+I work on agent collaboration, agent safety, and multimodal LLM safety. I build tools you can try with sample data.
 
 [Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [Résumé (EN)](https://serennity007.github.io/Serennity007-portfolio/resume-en.html) · [简历 (中文)](https://serennity007.github.io/Serennity007-portfolio/resume.html) · [Project navigator](https://github.com/Serennity007/repo-catalog) · [Email](mailto:1392452425a@gmail.com)
 
 PDF: [English](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-EN.pdf) · [中文](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-ZH.pdf)
+
+## Try it in your browser
+
+- **[MurmurBay](https://serennity007.github.io/murmurbay/)** — Watch a rumor spread among 12 residents. Who believes it?
+- **[Agent Trace](https://serennity007.github.io/Serennity007-portfolio/agent-trace.html)** — Open the synthetic OpenCode session. How many of the three tool calls failed? No personal logs needed.
+
+**Why can 6.6% of tokens cost 40.8% of the total?** In the [six-session example](https://github.com/Serennity007/agent-trace/tree/main/examples/report-demo), output costs more per token than cache reads. [Check the rates](https://github.com/Serennity007/agent-trace/blob/main/src/pricing.js) or change the agent in the report.
+
+Follow **@Serennity007** for new agent experiments, the data behind them and tools you can run locally.
 
 ## Now
 
@@ -16,23 +25,19 @@ PDF: [English](https://serennity007.github.io/Serennity007-portfolio/assets/resu
 
 ### MurmurBay · 呢喃湾
 
-**One sentence in, a bay of self-interested residents out.**
-
-An open-source multi-agent social simulator: 12 residents, 4 curated scenario packs, a 24-seed **Parallel Bays** scan and counterfactual stones. Zero runtime dependencies, deterministic by seed, portable field reports — and optional LLM voices that never change the verdict.
+Choose one of four scenarios in this open-source social simulation. Replay it with the same seed, then use **Parallel Bays** to compare outcomes across 24 seeds. You can export the results as a report. An optional LLM writes dialogue without changing the verdict.
 
 `JavaScript` · `0 runtime deps` · `35 tests` · `v0.2.0`
 
 **[▶ Try the live bay](https://serennity007.github.io/murmurbay/)** · [Source](https://github.com/Serennity007/murmurbay) · [Release notes](https://github.com/Serennity007/murmurbay/releases/tag/v0.2.0)
 
-## Research & Background
+## Honors & exchange
 
-- **Publication** — paper accepted at KSEM (CCF-C) ([CCF classification](https://www.ccf.org.cn/c/2017-04-25/592085.shtml)).
-- **Research** — agent collaboration, agent safety, and multimodal LLM safety.
-- **Honors & exchange** — National Scholarship; Huawei ICT Competition **National First Prize**; NUS exchange; IELTS 6.5.
+National Scholarship · Huawei ICT Competition **National First Prize** · NUS exchange · IELTS 6.5
 
 ## Eight builds to start with
 
-Selected tools, research workflows and applications. Every card opens the public source; first-run guides live in the [project navigator](https://github.com/Serennity007/repo-catalog).
+Each card links to the source code. The [project navigator](https://github.com/Serennity007/repo-catalog) includes first-run guides.
 
 <table>
 <tr>
@@ -59,26 +64,25 @@ More experiments, skills and snapshots live in the [project navigator](https://g
 
 ## AI collections
 
-**Thirteen new bilingual maps · 401 entries** — led by the fastest-moving agent and creative layers of 2026, all link-checked with original work and references kept separate.
+**13 bilingual collections · 401 entries**
 
-### Hottest now: skills, harnesses, context and creative production
-
-| Agent skills | Harnesses & context |
+| Collection · entries | What you can do |
 | --- | --- |
-| [**Agent Skill Packs**](https://github.com/Serennity007/awesome-agent-skill-packs) · 28 entries — official SKILL.md catalogs, engineering, design, research & security skills | [**Agent Harnesses**](https://github.com/Serennity007/awesome-agent-harnesses) · 32 entries — DeepSeek Harness wave, coding TUIs, fleets, remote control & guardrails |
-| [**Context Engineering**](https://github.com/Serennity007/awesome-context-engineering) · 26 entries — token compression, persistent context, codebase graphs & spec-driven workflows | |
-| [**Generative UI**](https://github.com/Serennity007/awesome-generative-ui) · 25 entries — agent frontends, generative UI protocols, design-engineering components & AI design workspaces | [**AI Creative Production**](https://github.com/Serennity007/awesome-ai-creative-production) · 30 entries — agentic video pipelines, code-driven film craft, generative video/audio models & creative runtimes |
+| [Agent Skill Packs](https://github.com/Serennity007/awesome-agent-skill-packs) · 28 | Find a skill for a coding or research task. |
+| [Agent Harnesses](https://github.com/Serennity007/awesome-agent-harnesses) · 32 | Compare ways to run and supervise coding agents. |
+| [Context Engineering](https://github.com/Serennity007/awesome-context-engineering) · 26 | Keep useful context within a token budget. |
+| [Generative UI](https://github.com/Serennity007/awesome-generative-ui) · 25 | Turn agent responses into interactive views. |
+| [AI Creative Production](https://github.com/Serennity007/awesome-ai-creative-production) · 30 | Build a video or audio workflow. |
+| [Agent Memory](https://github.com/Serennity007/awesome-agent-memory) · 33 | Compare how agents store and recall information. |
+| [Agent Evals](https://github.com/Serennity007/awesome-agent-evals) · 41 | Choose a benchmark for an agent task. |
+| [Agent Protocols](https://github.com/Serennity007/awesome-agent-protocols) · 25 | Compare MCP, A2A and related protocols. |
+| [Local AI](https://github.com/Serennity007/awesome-local-ai) · 39 | Choose a runtime for your device. |
+| [LLM Reasoning](https://github.com/Serennity007/awesome-llm-reasoning) · 32 | Explore how models use extra inference time. |
+| [AI Scientists](https://github.com/Serennity007/awesome-ai-scientists) · 30 | Compare automated research systems. |
+| [Synthetic Data](https://github.com/Serennity007/awesome-synthetic-data) · 31 | Generate and check training examples. |
+| [Time Series Foundation Models](https://github.com/Serennity007/awesome-time-series-foundation-models) · 29 | Compare forecasting models and benchmarks. |
 
-### The rest of the AI stack
-
-| Agents & safety | Models, data & infrastructure |
-| --- | --- |
-| [**Agent Memory**](https://github.com/Serennity007/awesome-agent-memory) · 33 entries — layers, temporal graphs, benchmarks & papers | [**Local AI**](https://github.com/Serennity007/awesome-local-ai) · 39 entries — runtimes, desktop apps, on-device inference |
-| [**Agent Evals**](https://github.com/Serennity007/awesome-agent-evals) · 41 entries — benchmarks, evaluation frameworks & observability | [**LLM Reasoning**](https://github.com/Serennity007/awesome-llm-reasoning) · 32 entries — reasoning models, RLVR, inference-time compute |
-| [**Agent Protocols**](https://github.com/Serennity007/awesome-agent-protocols) · 25 entries — MCP, A2A, ACP, AG-UI & AP2 | [**AI Scientists**](https://github.com/Serennity007/awesome-ai-scientists) · 30 entries — autonomous research, deep research, benchmarks |
-| [**Synthetic Data**](https://github.com/Serennity007/awesome-synthetic-data) · 31 entries — generation, curation, labeling & evaluation | [**Time Series Foundation Models**](https://github.com/Serennity007/awesome-time-series-foundation-models) · 29 entries — models, libraries & benchmarks |
-
-**More collections**
+### Interview prep, CS fundamentals and security
 
 | Agents & careers | CS & security |
 | --- | --- |
