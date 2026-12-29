@@ -44,7 +44,7 @@ const cards = [
       'ranking, multi-framework consensus and cost-aware backtesting.',
       '38 original Skills · 40 scripts · a one-command offline demo.'
     ],
-    chips: ['38 SKILLS', '40 SCRIPTS', '202 TESTS'],
+    chips: ['CSV INPUT', 'PERCENTILE RANKS', 'TRADING COSTS'],
     accent: '#fbbf24',
     accent2: '#34d399',
     motif: 'candles'
@@ -166,7 +166,7 @@ const zhCopy = {
       '多框架共识与含成本回测，串成可复核的研究流程。',
       '38 个原创 Skills · 40 个脚本 · 一条命令跑离线示例。'
     ],
-    chips: ['38 个 SKILLS', '40 个脚本', '202 项测试']
+    chips: ['CSV 输入', '百分位排名', '交易成本核算']
   },
   'xss-audit': {
     kicker: '03 / 安全审计 · 源码审查',

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="heroTitle heroDesc">
-  <title id="heroTitle">Zhengtao Liang / Serennity007 — agent collaboration, safety and open tools</title>
-  <desc id="heroDesc">Terminal-style profile card for Zhengtao Liang / Serennity007. Focus: agent collaboration, agent safety and multimodal LLM safety. Open tools, reproducible demos, evidence first. Interactive demos for MurmurBay and Agent Trace. Huawei ICT Competition: National First Prize. National Scholarship. NUS exchange, IELTS 6.5. Currently building in public; latest ship MurmurBay v0.2.0.</desc>
+  <title id="heroTitle">Zhengtao Liang / Serennity007 — three browser experiments</title>
+  <desc id="heroDesc">Zhengtao Liang studies agent collaboration, agent safety and multimodal LLM safety. Three browser experiments explore percentile ranks, agent costs and rumor spread. Huawei ICT Competition National First Prize, National Scholarship, NUS exchange, IELTS 6.5.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0e1d2e"/>
@@ -46,7 +46,7 @@
     <text x="40" y="80" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="13.5"><tspan fill="#22d3ee">$</tspan><tspan fill="#e2e8f0"> whoami</tspan></text>
     <text x="39" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-.8" fill="#f8fafc">ZHENGTAO LIANG<tspan dx="14" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#22d3ee">/ Serennity007</tspan></text>
     <text x="41" y="167" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="19" font-weight="700" letter-spacing=".1"><tspan fill="#22d3ee">Agent collaboration</tspan><tspan fill="#64748b">  ·  </tspan><tspan fill="#e2e8f0">Agent safety</tspan><tspan fill="#64748b">  ·  </tspan><tspan fill="#e2e8f0">Multimodal LLM safety</tspan></text>
-    <text x="41" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" letter-spacing=".15" fill="#93a9c0">Open tools  ·  reproducible demos  ·  evidence first.</text>
+    <text x="41" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="13.5" letter-spacing=".15" fill="#93a9c0">Open tools  ·  reproducible demos  ·  Rank Lab, Agent Trace and MurmurBay</text>
 
     <line x1="40" y1="214" x2="752" y2="214" stroke="#dbeafe" stroke-opacity=".09"/>
 
@@ -67,7 +67,7 @@
     <line x1="808" y1="174" x2="1144" y2="174" stroke="#dbeafe" stroke-opacity=".1"/>
 
     <text x="808" y="125" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="8.6" letter-spacing=".85" fill="#748ca5">TRY IN BROWSER</text>
-    <text x="808" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#f1f5f9"><tspan fill="#fbbf24">2</tspan> interactive demos</text>
+    <text x="808" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#f1f5f9"><tspan fill="#fbbf24">3</tspan> interactive demos</text>
 
     <text x="994" y="125" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="8.6" letter-spacing=".85" fill="#748ca5">HUAWEI ICT</text>
     <text x="994" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#f1f5f9">National First Prize</text>
@@ -83,7 +83,7 @@
       <animate attributeName="opacity" values=".95;.3;.95" dur="2.2s" repeatCount="indefinite"/>
     </circle>
     <text x="808" y="281" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="9.6" font-weight="600" letter-spacing="1" fill="#b6c9dc">STATUS  /  <tspan fill="#22d3ee">BUILDING IN PUBLIC</tspan></text>
-    <text x="790" y="301" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="9.2" letter-spacing=".45" fill="#6f859b">LATEST SHIP  /  <tspan fill="#fbbf24">murmurbay v0.2.0</tspan></text>
+    <text x="790" y="301" font-family="JetBrains Mono, 'Cascadia Code', Consolas, monospace" font-size="9.2" letter-spacing=".45" fill="#6f859b">FEATURED BUILD  /  <tspan fill="#fbbf24">murmurbay v0.2.0</tspan></text>
 
     <!-- ticker -->
     <line x1="40" y1="324" x2="1160" y2="324" stroke="#dbeafe" stroke-opacity=".09"/>

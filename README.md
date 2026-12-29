@@ -1,23 +1,22 @@
 [English](README.md) | [中文](README.zh.md)
 
-<img src=".github/terminal.svg" width="100%" alt="Terminal card for Zhengtao Liang / Serennity007 — agent collaboration, safety and open tools. Huawei ICT National First Prize, National Scholarship and NUS exchange." />
+<img src=".github/terminal.svg" width="100%" alt="Zhengtao Liang / Serennity007 — three experiments on ranking, agent costs and rumor spread. Huawei ICT National First Prize, National Scholarship and NUS exchange." />
 
 # Zhengtao Liang · `Serennity007`
 
-I work on agent collaboration, agent safety, and multimodal LLM safety. I build tools you can try with sample data.
+I work on agent collaboration, agent safety, and multimodal LLM safety.
+
+## Try three experiments in your browser
+
+- **[Rank Lab](https://serennity007.github.io/Serennity007-portfolio/rank-lab.html?lang=en#3)** — Can the winner change while the original raw scores stay fixed? Add two rows and watch the percentile ranks shift.
+- **[Agent Trace](https://serennity007.github.io/Serennity007-portfolio/agent-trace.html)** — Why do output tokens account for 6.6% of usage but 40.8% of estimated cost? Compare [six synthetic sessions](https://github.com/Serennity007/agent-trace/tree/main/examples/report-demo) and [check the rates](https://github.com/Serennity007/agent-trace/blob/main/src/pricing.js).
+- **[MurmurBay](https://serennity007.github.io/murmurbay/)** — A rumor reaches a town of 12. Replay the same seed, change one event and see who changes their mind.
+
+Follow **@Serennity007** for new ranking and agent experiments, with sample data and code you can run locally.
 
 [Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [Résumé (EN)](https://serennity007.github.io/Serennity007-portfolio/resume-en.html) · [简历 (中文)](https://serennity007.github.io/Serennity007-portfolio/resume.html) · [Project navigator](https://github.com/Serennity007/repo-catalog) · [Email](mailto:1392452425a@gmail.com)
 
 PDF: [English](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-EN.pdf) · [中文](https://serennity007.github.io/Serennity007-portfolio/assets/resumes/Liang-Zhengtao-Resume-ZH.pdf)
-
-## Try it in your browser
-
-- **[MurmurBay](https://serennity007.github.io/murmurbay/)** — Watch a rumor spread among 12 residents. Who believes it?
-- **[Agent Trace](https://serennity007.github.io/Serennity007-portfolio/agent-trace.html)** — Open the synthetic OpenCode session. How many of the three tool calls failed? No personal logs needed.
-
-**Why can 6.6% of tokens cost 40.8% of the total?** In the [six-session example](https://github.com/Serennity007/agent-trace/tree/main/examples/report-demo), output costs more per token than cache reads. [Check the rates](https://github.com/Serennity007/agent-trace/blob/main/src/pricing.js) or change the agent in the report.
-
-Follow **@Serennity007** for new agent experiments, the data behind them and tools you can run locally.
 
 ## Now
 
